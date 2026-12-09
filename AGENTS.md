@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+- Use TanStack Start file routes with shared storefront UI in `src/components/store`; this keeps the preview's browsing and shopping flows consistent.
+- Keep ALORII preview catalog data in `src/data/products.ts`; product, collection, cart, and search views must share this one source of truth.
+- The design preview has no live checkout or backend; persist only the preview bag on the device and keep payment actions explicitly disconnected.
