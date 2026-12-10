@@ -13,7 +13,7 @@ function NotFoundComponent() {
   return (
     <main className="flex min-h-[65vh] items-center justify-center px-6 py-24 text-center">
       <div className="max-w-lg">
-        <p className="eyebrow text-primary">404 · A little lost</p>
+        <p className="eyebrow text-gold">404 · A little lost</p>
         <h1 className="editorial-title mt-5 text-6xl sm:text-7xl">This page has slipped away.</h1>
         <p className="mx-auto mt-6 max-w-md text-sm leading-7 text-muted-foreground">The page you’re looking for doesn’t exist or has moved. Let us take you somewhere beautiful instead.</p>
         <Link to="/" className="luxury-button mt-8">Return home</Link>
@@ -29,7 +29,7 @@ function ErrorComponent({ error, reset }: ErrorComponentProps) {
   return (
     <main className="flex min-h-[65vh] items-center justify-center px-6 py-24 text-center">
       <div className="max-w-lg">
-        <p className="eyebrow text-primary">A moment, please</p>
+        <p className="eyebrow text-gold">A moment, please</p>
         <h1 className="editorial-title mt-5 text-5xl">This page didn’t load beautifully.</h1>
         <p className="mt-5 text-sm leading-7 text-muted-foreground">Something went wrong on our end. Please try again or return home.</p>
         <div className="mt-8 flex flex-wrap justify-center gap-3">
@@ -56,7 +56,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     ],
     links: [
       { rel: "stylesheet", href: appCss },
-      { rel: "icon", href: "/favicon.svg", type: "image/svg+xml" },
+      { rel: "icon", href: "/favicon.ico", type: "image/x-icon" },
       { rel: "preconnect", href: "https://fonts.googleapis.com" },
       { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
       { rel: "stylesheet", href: "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700&display=swap" },

@@ -1,13 +1,12 @@
 import { Link } from "@tanstack/react-router";
 import { Instagram, Facebook } from "lucide-react";
-import { Logo } from "./Logo";
 
 export function Footer() {
   return (
     <footer className="bg-primary text-primary-foreground">
       <div className="mx-auto grid max-w-[1500px] gap-12 px-6 py-16 sm:px-10 md:grid-cols-2 lg:grid-cols-[1.5fr_1fr_1fr_1fr] lg:px-12 lg:py-20">
         <div>
-          <Link to="/" aria-label="ALORII home" className="inline-block"><Logo className="h-12 w-40" /></Link>
+          <Link to="/" className="font-display text-4xl font-medium tracking-[0.22em]">ALORII</Link>
           <p className="mt-5 max-w-xs font-display text-2xl italic leading-7 opacity-85">Everyday elegance.<br />Beautifully curated.</p>
           <div className="mt-7 flex gap-3">
             <a href="https://www.instagram.com/" target="_blank" rel="noreferrer" aria-label="Instagram" className="border border-primary-foreground/25 p-2.5 transition-colors hover:bg-primary-foreground hover:text-primary"><Instagram className="size-4" strokeWidth={1.5} /></a>
@@ -15,7 +14,7 @@ export function Footer() {
           </div>
         </div>
         <div>
-          <h2 className="eyebrow text-primary-foreground">Shop</h2>
+          <h2 className="eyebrow text-gold">Shop</h2>
           <ul className="mt-5 space-y-3 text-sm opacity-80">
             <li><Link to="/collections/$handle" params={{ handle: "new-arrivals" }} className="hover:opacity-70">New Arrivals</Link></li>
             <li><Link to="/collections/$handle" params={{ handle: "best-sellers" }} className="hover:opacity-70">Best Sellers</Link></li>
@@ -25,7 +24,7 @@ export function Footer() {
           </ul>
         </div>
         <div>
-          <h2 className="eyebrow text-primary-foreground">Here to help</h2>
+          <h2 className="eyebrow text-gold">Here to help</h2>
           <ul className="mt-5 space-y-3 text-sm opacity-80">
             <li><Link to="/customer-care/$page" params={{ page: "contact" }} className="hover:opacity-70">Contact Us</Link></li>
             <li><Link to="/customer-care/$page" params={{ page: "shipping" }} className="hover:opacity-70">Shipping & Delivery</Link></li>
@@ -34,9 +33,9 @@ export function Footer() {
           </ul>
         </div>
         <div>
-          <h2 className="eyebrow text-primary-foreground">Visit with us</h2>
+          <h2 className="eyebrow text-gold">Visit with us</h2>
           <p className="mt-5 text-sm leading-7 opacity-80">Thoughtful pieces, personal touches and a little everyday beauty.</p>
-          <Link to="/about" className="mt-5 inline-block border-b border-primary-foreground/60 pb-1 text-xs uppercase tracking-[0.14em]">Our story</Link>
+          <Link to="/about" className="mt-5 inline-block border-b border-gold pb-1 text-xs uppercase tracking-[0.14em]">Our story</Link>
         </div>
       </div>
       <div className="border-t border-primary-foreground/15">

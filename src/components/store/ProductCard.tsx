@@ -24,7 +24,7 @@ export function ProductCard({ product, priority = false }: { product: Product; p
       <div className="pt-4 text-center">
         <p className="text-[0.58rem] uppercase tracking-[0.16em] text-muted-foreground">{product.category}</p>
         <h3 className="mt-1.5 font-display text-[1.35rem] leading-tight">
-          <Link to="/products/$slug" params={{ slug: product.slug }} className="transition-colors hover:text-primary">{product.name}</Link>
+          <Link to="/products/$slug" params={{ slug: product.slug }} className="transition-colors hover:text-gold">{product.name}</Link>
         </h3>
         <p className="mt-1.5 text-xs tracking-wide text-muted-foreground">{formatPrice(product.price)}</p>
       </div>
