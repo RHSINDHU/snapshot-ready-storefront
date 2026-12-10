@@ -44,7 +44,7 @@ function CollectionPage() {
     <main>
       <section className="border-b bg-secondary px-6 py-16 text-center sm:py-20">
         <nav aria-label="Breadcrumb" className="mb-6 text-[0.58rem] uppercase tracking-[0.16em] text-muted-foreground"><Link to="/" className="hover:text-foreground">Home</Link><span className="mx-2">/</span><span>{collection.title}</span></nav>
-        <p className="eyebrow text-gold">{collection.eyebrow}</p><h1 className="editorial-title mt-4 text-6xl sm:text-7xl">{collection.title}</h1><p className="mx-auto mt-5 max-w-lg text-sm leading-6 text-muted-foreground">{collection.description}</p>
+        <p className="eyebrow text-primary">{collection.eyebrow}</p><h1 className="editorial-title mt-4 text-6xl sm:text-7xl">{collection.title}</h1><p className="mx-auto mt-5 max-w-lg text-sm leading-6 text-muted-foreground">{collection.description}</p>
       </section>
       <section className="mx-auto max-w-[1500px] px-5 py-10 sm:px-8 lg:px-12 lg:py-14">
         <div className="border-b pb-6">
@@ -66,5 +66,5 @@ function CollectionPage() {
 }
 
 function FilterSelect({ label, value, onChange, options }: { label: string; value: string; onChange: (value: string) => void; options: string[][] }) {
-  return <label className="relative block"><span className="sr-only">{label}</span><select value={value} onChange={(event) => onChange(event.target.value)} className="h-12 w-full cursor-pointer appearance-none border bg-background px-4 pr-10 text-[0.65rem] font-medium uppercase tracking-[0.1em] outline-none focus:border-gold">{options.map(([optionValue, optionLabel]) => <option key={optionValue} value={optionValue}>{optionLabel}</option>)}</select><ChevronDown className="pointer-events-none absolute right-4 top-4 size-4 text-muted-foreground" strokeWidth={1.5} /></label>;
+  return <label className="relative block"><span className="sr-only">{label}</span><select value={value} onChange={(event) => onChange(event.target.value)} className="h-12 w-full cursor-pointer appearance-none border bg-background px-4 pr-10 text-[0.65rem] font-medium uppercase tracking-[0.1em] outline-none focus:border-primary">{options.map(([optionValue, optionLabel]) => <option key={optionValue} value={optionValue}>{optionLabel}</option>)}</select><ChevronDown className="pointer-events-none absolute right-4 top-4 size-4 text-muted-foreground" strokeWidth={1.5} /></label>;
 }

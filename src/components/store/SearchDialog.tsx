@@ -31,7 +31,7 @@ export function SearchDialog({ open, onOpenChange }: { open: boolean; onOpenChan
                 <Link key={product.id} to="/products/$slug" params={{ slug: product.slug }} onClick={() => onOpenChange(false)} className="group flex items-center gap-4 border-b pb-3 last:border-0">
                   <img src={product.image} alt="" className="aspect-[4/5] w-16 object-cover" />
                   <div className="flex-1">
-                    <p className="font-display text-xl group-hover:text-gold">{product.name}</p>
+                    <p className="font-display text-xl group-hover:text-primary">{product.name}</p>
                     <p className="mt-1 text-[0.6rem] uppercase tracking-[0.14em] text-muted-foreground">{product.category}</p>
                   </div>
                   <p className="text-xs">{formatPrice(product.price)}</p>

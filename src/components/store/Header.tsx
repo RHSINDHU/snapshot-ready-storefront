@@ -5,6 +5,7 @@ import { Sheet, SheetClose, SheetContent, SheetDescription, SheetHeader, SheetTi
 import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle } from "@/components/ui/dialog";
 import { useCart } from "@/lib/cart";
 import { SearchDialog } from "./SearchDialog";
+import { Logo } from "./Logo";
 
 const navigation = [
   { label: "Home", to: "/" as const },
@@ -39,44 +40,44 @@ export function Header() {
               </SheetTrigger>
               <SheetContent side="left" className="w-[88%] max-w-sm gap-0 bg-background p-0">
                 <SheetHeader className="border-b px-7 py-7 text-left">
-                  <SheetTitle className="font-display text-3xl font-medium tracking-[0.18em]">ALORII</SheetTitle>
+                  <SheetTitle><Logo className="h-11 w-36" /></SheetTitle>
                   <SheetDescription className="text-[0.65rem] uppercase tracking-[0.14em]">Everyday elegance, beautifully curated</SheetDescription>
                 </SheetHeader>
                 <nav className="flex flex-col px-7 py-5">
                   {navigation.map((item) => (
                     <SheetClose asChild key={item.label}>
                       {"handle" in item ? (
-                        <Link to={item.to} params={{ handle: item.handle }} className="border-b py-4 font-display text-2xl transition-colors hover:text-gold">
+                        <Link to={item.to} params={{ handle: item.handle }} className="border-b py-4 font-display text-2xl transition-colors hover:text-primary">
                           {item.label}
                         </Link>
                       ) : (
-                        <Link to={item.to} className="border-b py-4 font-display text-2xl transition-colors hover:text-gold">{item.label}</Link>
+                        <Link to={item.to} className="border-b py-4 font-display text-2xl transition-colors hover:text-primary">{item.label}</Link>
                       )}
                     </SheetClose>
                   ))}
                   <SheetClose asChild>
-                    <Link to="/collections/$handle" params={{ handle: "sunglasses" }} className="border-b py-4 font-display text-2xl hover:text-gold">Sunglasses</Link>
+                    <Link to="/collections/$handle" params={{ handle: "sunglasses" }} className="border-b py-4 font-display text-2xl hover:text-primary">Sunglasses</Link>
                   </SheetClose>
                   <SheetClose asChild>
-                    <Link to="/collections/$handle" params={{ handle: "best-sellers" }} className="border-b py-4 font-display text-2xl hover:text-gold">Best Sellers</Link>
+                    <Link to="/collections/$handle" params={{ handle: "best-sellers" }} className="border-b py-4 font-display text-2xl hover:text-primary">Best Sellers</Link>
                   </SheetClose>
                 </nav>
               </SheetContent>
             </Sheet>
           </div>
 
-          <Link to="/" aria-label="ALORII home" className="font-display text-[1.75rem] font-medium tracking-[0.23em] sm:text-3xl lg:flex-1">
-            ALORII
+          <Link to="/" aria-label="ALORII home" className="flex items-center lg:flex-1">
+            <Logo className="h-10 w-36" />
           </Link>
 
           <nav aria-label="Main navigation" className="hidden items-center gap-6 lg:flex xl:gap-8">
             {navigation.map((item) =>
               "handle" in item ? (
-                <Link key={item.label} to={item.to} params={{ handle: item.handle }} className="relative py-2 text-[0.66rem] font-semibold uppercase tracking-[0.12em] after:absolute after:inset-x-0 after:bottom-0 after:mx-auto after:h-px after:w-0 after:bg-gold after:transition-all hover:after:w-full">
+                <Link key={item.label} to={item.to} params={{ handle: item.handle }} className="relative py-2 text-[0.66rem] font-semibold uppercase tracking-[0.12em] after:absolute after:inset-x-0 after:bottom-0 after:mx-auto after:h-px after:w-0 after:bg-primary after:transition-all hover:after:w-full">
                   {item.label}
                 </Link>
               ) : (
-                <Link key={item.label} to={item.to} className="relative py-2 text-[0.66rem] font-semibold uppercase tracking-[0.12em] after:absolute after:inset-x-0 after:bottom-0 after:mx-auto after:h-px after:w-0 after:bg-gold after:transition-all hover:after:w-full">
+                <Link key={item.label} to={item.to} className="relative py-2 text-[0.66rem] font-semibold uppercase tracking-[0.12em] after:absolute after:inset-x-0 after:bottom-0 after:mx-auto after:h-px after:w-0 after:bg-primary after:transition-all hover:after:w-full">
                   {item.label}
                 </Link>
               ),
@@ -101,7 +102,7 @@ export function Header() {
       <Dialog open={accountOpen} onOpenChange={setAccountOpen}>
         <DialogContent className="max-w-md rounded-none border-border bg-background p-8 sm:p-10">
           <DialogHeader>
-            <p className="eyebrow text-gold">Your ALORII</p>
+            <p className="eyebrow text-primary">Your ALORII</p>
             <DialogTitle className="font-display text-4xl font-medium tracking-tight">A more personal edit</DialogTitle>
             <DialogDescription className="pt-3 leading-6">
               Customer accounts will be available when the store is connected. You can still explore every piece and use your shopping bag in this preview.

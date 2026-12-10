@@ -21,7 +21,7 @@ export function CartDrawer() {
           </SheetHeader>
           {items.length === 0 ? (
             <div className="flex flex-1 flex-col items-center justify-center px-8 text-center">
-              <ShoppingBag className="size-9 text-gold" strokeWidth={1} />
+              <ShoppingBag className="size-9 text-primary" strokeWidth={1} />
               <h2 className="mt-6 font-display text-3xl">Your bag is waiting</h2>
               <p className="mt-3 text-sm leading-6 text-muted-foreground">Discover something beautiful to make it yours.</p>
               <SheetClose asChild><Link to="/collections/$handle" params={{ handle: "all" }} className="luxury-button mt-7">Explore the collection</Link></SheetClose>
@@ -32,7 +32,7 @@ export function CartDrawer() {
                 <p className="text-center text-[0.68rem] leading-5 text-muted-foreground">
                   {remaining > 0 ? <>You’re <span className="font-semibold text-foreground">{formatPrice(remaining)}</span> away from complimentary delivery.</> : "Complimentary delivery is yours."}
                 </p>
-                <div className="mt-3 h-1 overflow-hidden bg-secondary"><div className="h-full bg-gold transition-all" style={{ width: `${Math.min(100, (subtotal / FREE_SHIPPING_THRESHOLD) * 100)}%` }} /></div>
+                <div className="mt-3 h-1 overflow-hidden bg-secondary"><div className="h-full bg-primary transition-all" style={{ width: `${Math.min(100, (subtotal / FREE_SHIPPING_THRESHOLD) * 100)}%` }} /></div>
               </div>
               <div className="flex-1 overflow-y-auto px-6">
                 {items.map((item) => (
@@ -42,7 +42,7 @@ export function CartDrawer() {
                     </Link>
                     <div className="flex min-w-0 flex-1 flex-col">
                       <div className="flex items-start justify-between gap-3">
-                        <div><Link to="/products/$slug" params={{ slug: item.product.slug }} onClick={() => setIsOpen(false)} className="font-display text-xl leading-tight hover:text-gold">{item.product.name}</Link><p className="mt-1 text-[0.62rem] text-muted-foreground">{item.color}{item.size ? ` · ${item.size}` : ""}</p></div>
+                        <div><Link to="/products/$slug" params={{ slug: item.product.slug }} onClick={() => setIsOpen(false)} className="font-display text-xl leading-tight hover:text-primary">{item.product.name}</Link><p className="mt-1 text-[0.62rem] text-muted-foreground">{item.color}{item.size ? ` · ${item.size}` : ""}</p></div>
                         <button aria-label={`Remove ${item.product.name}`} onClick={() => removeItem(item.key)} className="cursor-pointer p-1 text-muted-foreground hover:text-destructive"><Trash2 className="size-3.5" strokeWidth={1.5} /></button>
                       </div>
                       <div className="mt-auto flex items-end justify-between pt-4">
@@ -69,7 +69,7 @@ export function CartDrawer() {
       <Dialog open={checkoutOpen} onOpenChange={setCheckoutOpen}>
         <DialogContent className="max-w-md rounded-none bg-background p-8 sm:p-10">
           <DialogHeader>
-            <p className="eyebrow text-gold">Design preview</p>
+            <p className="eyebrow text-primary">Design preview</p>
             <DialogTitle className="font-display text-4xl font-medium tracking-tight">Checkout isn’t connected yet</DialogTitle>
             <DialogDescription className="pt-3 leading-6">Your shopping bag works and is saved on this device. Secure checkout can be connected when you’re ready to launch; this preview never asks for or stores card details.</DialogDescription>
           </DialogHeader>
