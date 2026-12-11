@@ -39,7 +39,7 @@ export const products: Product[] = [
   {
     id: 1,
     slug: "azure-bloom-earrings",
-    name: "Azure Bloom Earrings",
+    name: "Azure Bloom Colourful Drop Earrings",
     category: "Jewellery",
     price: 32,
     image: azureBloom.url,
@@ -54,7 +54,7 @@ export const products: Product[] = [
   {
     id: 2,
     slug: "teardrop-charm-necklace",
-    name: "Teardrop Charm Necklace",
+    name: "Gold-Tone Teardrop Charm Necklace",
     category: "Jewellery",
     price: 38,
     image: teardropNecklace.url,
@@ -69,7 +69,7 @@ export const products: Product[] = [
   {
     id: 3,
     slug: "cat-eye-pendant-necklace",
-    name: "Cat-Eye Pendant Necklace",
+    name: "Round Cat-Eye Pendant Necklace",
     category: "Jewellery",
     price: 36,
     image: catEyeNecklace.url,
