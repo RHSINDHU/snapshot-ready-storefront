@@ -1,3 +1,12 @@
+import azureBloom from "@/assets/azure-bloom.jpg.asset.json";
+import azureBloomWorn from "@/assets/azure-bloom-worn.jpg.asset.json";
+import teardropNecklace from "@/assets/teardrop-necklace.png.asset.json";
+import teardropNecklaceWorn from "@/assets/teardrop-necklace-worn.png.asset.json";
+import catEyeNecklace from "@/assets/cat-eye-necklace.jpg.asset.json";
+import catEyeNecklaceDetail from "@/assets/cat-eye-necklace-detail.jpg.asset.json";
+import catEyeNecklaceStyled from "@/assets/cat-eye-necklace-styled.jpg.asset.json";
+import catEyeNecklaceWorn from "@/assets/cat-eye-necklace-worn.webp.asset.json";
+
 export type ProductCategory = "Jewellery" | "Bags" | "Sunglasses" | "Accessories" | "Lifestyle";
 
 export type Product = {
@@ -29,45 +38,45 @@ export const categoryImages: Record<ProductCategory, string> = {
 export const products: Product[] = [
   {
     id: 1,
-    slug: "aurelia-hoops",
-    name: "Aurelia Hoops",
+    slug: "azure-bloom-earrings",
+    name: "Azure Bloom Earrings",
     category: "Jewellery",
     price: 32,
-    image: "/images/aurelia-hoops.jpg",
-    gallery: ["/images/aurelia-hoops.jpg", "/images/jewellery-detail.jpg"],
-    description: "A softly sculpted take on the everyday hoop. Aurelia catches the light with an organic, gently curved silhouette that feels equally at home with silk or a simple white tee.",
-    details: ["18k gold-plated recycled brass", "Hypoallergenic sterling silver posts", "2.4cm diameter", "Presented in an ALORII pouch"],
-    colors: [{ name: "Champagne Gold", hex: "#C6A76A" }, { name: "Silver", hex: "#C9C9C7" }],
+    image: azureBloom.url,
+    gallery: [azureBloom.url, azureBloomWorn.url],
+    description: "Ornate drop earrings with jewel-toned accents and a gold-tone setting. A statement silhouette that brings a little colour and elegance to your evening edit.",
+    details: ["Decorative drop silhouette", "Green and purple-toned accents", "Gold-tone setting", "Materials and measurements to be confirmed"],
+    colors: [{ name: "Gold & Jewel Tones", hex: "#6F796A" }],
     badge: "Bestseller",
     bestseller: true,
     inStock: true,
   },
   {
     id: 2,
-    slug: "celeste-pendant",
-    name: "Celeste Pendant",
+    slug: "teardrop-charm-necklace",
+    name: "Teardrop Charm Necklace",
     category: "Jewellery",
     price: 38,
-    image: "/images/celeste-pendant.jpg",
-    gallery: ["/images/celeste-pendant.jpg", "/images/jewellery-detail.jpg"],
-    description: "An understated teardrop suspended from a fine chain. Designed to sit beautifully alone or layer with your most-loved necklaces.",
-    details: ["18k gold-plated recycled brass", "Adjustable 42–47cm chain", "Lobster clasp fastening", "Presented in an ALORII pouch"],
-    colors: [{ name: "Champagne Gold", hex: "#C6A76A" }],
+    image: teardropNecklace.url,
+    gallery: [teardropNecklace.url, teardropNecklaceWorn.url],
+    description: "A delicate gold-tone chain lined with clear teardrop charms. Light-catching details create a graceful finishing touch, whether worn with an open neckline or a simple everyday look.",
+    details: ["Multiple teardrop-shaped charms", "Clear, faceted accents", "Gold-tone chain and settings", "Materials and measurements to be confirmed"],
+    colors: [{ name: "Gold & Clear", hex: "#C6A76A" }],
     isNew: true,
     bestseller: true,
     inStock: true,
   },
   {
     id: 3,
-    slug: "isolde-pearl-bracelet",
-    name: "Isolde Pearl Bracelet",
+    slug: "cat-eye-pendant-necklace",
+    name: "Cat-Eye Pendant Necklace",
     category: "Jewellery",
     price: 36,
-    image: "/images/isolde-bracelet.jpg",
-    gallery: ["/images/isolde-bracelet.jpg", "/images/jewellery-detail.jpg"],
-    description: "Luminous freshwater pearls meet a delicate gold clasp in this modern heirloom. Each pearl has its own naturally beautiful shape.",
-    details: ["Freshwater cultured pearls", "18k gold-plated sterling silver clasp", "Adjustable 17–20cm length", "Naturally varied pearl shape"],
-    colors: [{ name: "Pearl", hex: "#EEE8DA" }],
+    image: catEyeNecklace.url,
+    gallery: [catEyeNecklace.url, catEyeNecklaceWorn.url, catEyeNecklaceDetail.url, catEyeNecklaceStyled.url],
+    description: "A round amber-toned pendant framed by a sculpted gold-tone border, suspended from a rope-style chain. Warm tones and a softly polished silhouette make it an effortless focal point.",
+    details: ["Round amber-toned centre", "Sculpted gold-tone pendant border", "Rope-style chain", "Materials and measurements to be confirmed"],
+    colors: [{ name: "Gold & Amber", hex: "#A66F27" }],
     badge: "Bestseller",
     bestseller: true,
     inStock: true,
