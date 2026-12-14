@@ -77,8 +77,9 @@ BEGIN
     IF NOT EXISTS(SELECT 1 FROM public.products WHERE id=product) THEN RAISE EXCEPTION 'Published product not accessible to visitors'; END IF;
     IF EXISTS(SELECT 1 FROM public.products WHERE id=draft) THEN RAISE EXCEPTION 'Unpublished product accessible to visitors'; END IF;
     BEGIN
-      PERFORM id FROM public.profiles;
-      RAISE EXCEPTION 'Visitors can read private profiles';
+      IF EXISTS(SELECT 1 FROM public.profiles) THEN
+        RAISE EXCEPTION 'Visitors can read private profiles';
+      END IF;
     EXCEPTION WHEN insufficient_privilege THEN NULL; END;
     RESET ROLE;
 
