@@ -11,4 +11,4 @@
 - [x] Inspect the connected database and existing storefront without changing its design
 - [x] Create the catalogue, inventory, customer, address, order, and order-item tables
 - [x] Add secure customer/admin access rules and automatic profile/timestamp/inventory handling
-- [ ] Verify the migrated schema, security rules, and storefront build
+- [x] Verify the migrated schema, security rules, and storefront build
