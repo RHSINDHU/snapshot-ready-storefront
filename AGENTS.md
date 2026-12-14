@@ -31,4 +31,6 @@ use the editor.
 
 - Use TanStack Start file routes with shared storefront UI in `src/components/store`; this keeps the preview's browsing and shopping flows consistent.
 - Keep ALORII preview catalog data in `src/data/products.ts`; product, collection, cart, and search views must share this one source of truth.
-- The design preview has no live checkout or backend; persist only the preview bag on the device and keep payment actions explicitly disconnected.
+- The storefront remains a design preview even with the store schema in place; keep its device-only bag and payment actions disconnected until live commerce is explicitly requested.
+- Keep store schema changes in tool-managed Supabase migrations and live SQL regression checks in `src/test/store-database.sql`; this separates database architecture from the preview catalog.
+- Keep `has_role` security-invoker and the `user_roles` read policy self-only, without role predicates; this permits current-user admin checks without recursive policies or elevated RPC access.
