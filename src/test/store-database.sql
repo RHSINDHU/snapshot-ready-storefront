@@ -48,7 +48,7 @@ BEGIN
       RAISE EXCEPTION 'Sale price above regular price was accepted';
     EXCEPTION WHEN check_violation THEN NULL; END;
     BEGIN
-      INSERT INTO public.inventory(product_id, variant_id) VALUES(draft, variant);
+      UPDATE public.inventory SET product_id=draft WHERE variant_id=variant;
       RAISE EXCEPTION 'A variant was attached to the wrong product';
     EXCEPTION WHEN foreign_key_violation THEN NULL; END;
 
