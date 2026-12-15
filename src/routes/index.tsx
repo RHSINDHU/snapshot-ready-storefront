@@ -2,7 +2,7 @@ import { useState, type FormEvent } from "react";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight, Package, RotateCcw, Sparkles } from "lucide-react";
 import { ProductCard } from "@/components/store/ProductCard";
-import { products } from "@/data/products";
+import { useCatalog } from '@/lib/catalog';
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -25,6 +25,7 @@ const collectionCards = [
 ];
 
 function Index() {
+  const { products } = useCatalog();
   const [email, setEmail] = useState("");
   const [subscribed, setSubscribed] = useState(false);
   const bestsellers = products.filter((product) => product.bestseller).slice(0, 4);

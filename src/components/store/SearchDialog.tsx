@@ -2,15 +2,17 @@ import { useMemo, useState } from "react";
 import { Link } from "@tanstack/react-router";
 import { Search } from "lucide-react";
 import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle } from "@/components/ui/dialog";
-import { formatPrice, products } from "@/data/products";
+import { formatPrice } from "@/data/products";
+import { useCatalog } from '@/lib/catalog';
 
 export function SearchDialog({ open, onOpenChange }: { open: boolean; onOpenChange: (open: boolean) => void }) {
+  const { products } = useCatalog();
   const [query, setQuery] = useState("");
   const results = useMemo(() => {
     const term = query.trim().toLowerCase();
     if (!term) return products.slice(0, 4);
     return products.filter((product) => `${product.name} ${product.category}`.toLowerCase().includes(term));
-  }, [query]);
+  }, [query, products]);
 
   return (
     <Dialog open={open} onOpenChange={onOpenChange}>
@@ -34,7 +36,7 @@ export function SearchDialog({ open, onOpenChange }: { open: boolean; onOpenChan
                     <p className="font-display text-xl group-hover:text-gold">{product.name}</p>
                     <p className="mt-1 text-[0.6rem] uppercase tracking-[0.14em] text-muted-foreground">{product.category}</p>
                   </div>
-                  <p className="text-xs">{formatPrice(product.price)}</p>
+                  <p className="text-xs">{formatPrice(product.price, product.currency)}</p>
                 </Link>
               ))}
             </div>

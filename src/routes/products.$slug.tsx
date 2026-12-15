@@ -2,12 +2,15 @@ import { useState } from "react";
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { Check, Minus, Plus, RotateCcw, ShoppingBag, Truck } from "lucide-react";
 import { ProductCard } from "@/components/store/ProductCard";
-import { formatPrice, getProduct, products } from "@/data/products";
+import { formatPrice } from "@/data/products";
+import { getStoreCatalog } from '@/lib/catalog.functions';
+import { useCatalog } from '@/lib/catalog';
 import { useCart } from "@/lib/cart";
 
 export const Route = createFileRoute("/products/$slug")({
-  loader: ({ params }) => {
-    const product = getProduct(params.slug);
+  loader: async ({ params }) => {
+    const catalog = await getStoreCatalog();
+    const product = catalog.products.find(p => p.slug === params.slug);
     if (!product) throw notFound();
     return { product };
   },
@@ -20,7 +23,13 @@ export const Route = createFileRoute("/products/$slug")({
 });
 
 function ProductPage() {
-  const { product } = Route.useLoaderData();
+  const { products } = useCatalog();
+  const initial = Route.useLoaderData().product;
+  const product = products.find(p => p.id === initial.id);
+  return product ? <ProductDetail key={product.id} product={product} products={products} /> : <main className="p-16 text-center">This piece is no longer available.</main>;
+}
+
+function ProductDetail({ product, products }: { product: import('@/data/products').Product; products: import('@/data/products').Product[] }) {
   const { addItem } = useCart();
   const [selectedImage, setSelectedImage] = useState(product.image);
   const [color, setColor] = useState(product.colors[0]?.name ?? "Default");

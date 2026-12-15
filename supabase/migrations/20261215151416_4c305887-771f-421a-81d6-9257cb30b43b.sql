@@ -1,0 +1,5 @@
+CREATE POLICY "Admins view product photos" ON storage.objects FOR SELECT TO authenticated USING (bucket_id='product-images' AND public.has_role((select auth.uid()),'admin'));
+CREATE POLICY "Admins upload product photos" ON storage.objects FOR INSERT TO authenticated WITH CHECK (bucket_id='product-images' AND public.has_role((select auth.uid()),'admin'));
+CREATE POLICY "Admins replace product photos" ON storage.objects FOR UPDATE TO authenticated USING (bucket_id='product-images' AND public.has_role((select auth.uid()),'admin')) WITH CHECK (bucket_id='product-images' AND public.has_role((select auth.uid()),'admin'));
+CREATE POLICY "Admins delete product photos" ON storage.objects FOR DELETE TO authenticated USING (bucket_id='product-images' AND public.has_role((select auth.uid()),'admin'));
+CREATE POLICY "Published product photos can be viewed" ON storage.objects FOR SELECT TO anon,authenticated USING (bucket_id='product-images' AND EXISTS (SELECT 1 FROM public.products p JOIN public.categories c ON c.id=p.category_id WHERE p.is_published AND c.is_active AND ('storage:' || storage.objects.name)=ANY(p.product_images)));

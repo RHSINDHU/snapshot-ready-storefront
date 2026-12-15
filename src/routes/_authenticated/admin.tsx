@@ -1,0 +1,18 @@
+import { useState } from 'react';
+import { createFileRoute, Outlet, Link, useNavigate } from '@tanstack/react-router';
+import { useQueryClient } from '@tanstack/react-query';
+import { LayoutDashboard, Gem, FolderOpen, Boxes, Settings, LogOut, ArrowUpRight, Menu, X } from 'lucide-react';
+import { supabase } from '@/integrations/supabase/client';
+import { adminHead } from '@/components/admin/AdminCommon';
+export const Route = createFileRoute('/_authenticated/admin')({ head: () => adminHead('Store management'), component: AdminLayout });
+const links = [{ to: '/admin', label: 'Dashboard', icon: LayoutDashboard }, { to: '/admin/products', label: 'Products', icon: Gem }, { to: '/admin/categories', label: 'Categories', icon: FolderOpen }, { to: '/admin/inventory', label: 'Inventory', icon: Boxes }, { to: '/admin/settings', label: 'Settings', icon: Settings }] as const;
+function AdminLayout() {
+  const { adminUser } = Route.useRouteContext(); const navigate = useNavigate(); const queryClient = useQueryClient(); const [open, setOpen] = useState(false); const [busy, setBusy] = useState(false); const [error, setError] = useState('');
+  async function logout() {
+    setBusy(true); await queryClient.cancelQueries(); queryClient.clear();
+    const result = await supabase.auth.signOut();
+    if (result.error) { setError('Unable to sign out. Please try again.'); setBusy(false); return; }
+    await navigate({ to: '/auth', replace: true });
+  }
+  return <div className="min-h-screen bg-secondary/40"><header className="flex h-16 items-center justify-between border-b bg-background px-5 lg:hidden"><Link to="/admin" className="font-display text-2xl tracking-[.2em]">ALORII</Link><button aria-label={open ? 'Close admin menu' : 'Open admin menu'} onClick={() => setOpen(!open)}>{open ? <X /> : <Menu />}</button></header>{open && <button aria-label="Close sidebar" className="fixed inset-0 top-16 z-30 bg-primary/30 lg:hidden" onClick={() => setOpen(false)} />}<aside className={`${open ? 'flex' : 'hidden'} fixed inset-y-0 left-0 z-40 w-64 flex-col border-r bg-background px-5 pb-6 pt-9 max-lg:top-16 lg:flex`}><Link to="/admin" className="px-3 font-display text-3xl tracking-[.25em]">ALORII</Link><p className="mt-2 px-3 text-[10px] uppercase tracking-[.22em] text-muted-foreground">Store administration</p><nav aria-label="Admin navigation" className="mt-12 space-y-2">{links.map(({ to, label, icon: Icon }) => <Link key={to} to={to} activeOptions={{ exact: to === '/admin' }} onClick={() => setOpen(false)} className="flex items-center gap-3 rounded-lg px-3 py-3 text-sm text-muted-foreground hover:bg-secondary" activeProps={{ className: 'bg-primary text-primary-foreground hover:bg-primary' }}><Icon className="size-4" />{label}</Link>)}</nav><div className="mt-auto space-y-4 pt-10"><Link to="/" className="flex items-center gap-3 px-3 text-sm"><ArrowUpRight className="size-4" /> View storefront</Link><div className="border-t pt-5"><p className="truncate px-3 text-xs text-muted-foreground">{adminUser.email}</p><button disabled={busy} onClick={logout} className="mt-4 flex items-center gap-3 px-3 text-sm"><LogOut className="size-4" />{busy ? 'Signing out…' : 'Logout'}</button>{error && <p role="alert" className="mt-3 text-xs text-destructive">{error}</p>}</div></div></aside><div className="lg:pl-64"><header className="hidden h-20 items-center justify-between border-b bg-background px-10 lg:flex"><p className="text-sm text-muted-foreground">Your store, thoughtfully managed.</p><span className="rounded-full border px-3 py-1.5 text-xs">Administrator</span></header><div className="mx-auto max-w-7xl p-5 sm:p-8 lg:p-10"><Outlet /></div></div></div>;
+}

@@ -12,3 +12,11 @@
 - [x] Create the catalogue, inventory, customer, address, order, and order-item tables
 - [x] Add secure customer/admin access rules and automatic profile/timestamp/inventory handling
 - [x] Verify the migrated schema, security rules, and storefront build
+
+## Admin dashboard
+- [ ] Add secure login and administrator-only pages using existing Supabase roles
+- [ ] Add product/category management and private image uploads
+- [ ] Add stock editing, history, and low-stock warnings
+- [ ] Connect published catalogue changes without altering sample prices or storefront styling
+- [ ] Test validation, unauthorized access, and dashboard interactions
+- [ ] Verify live administrator login, saves, uploads, and stock updates (requires owner sign-in)

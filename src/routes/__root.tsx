@@ -1,5 +1,5 @@
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
-import { Outlet, Link, createRootRouteWithContext, useRouter, HeadContent, Scripts, type ErrorComponentProps } from "@tanstack/react-router";
+import { Outlet, Link, createRootRouteWithContext, useRouter, useLocation, HeadContent, Scripts, type ErrorComponentProps } from "@tanstack/react-router";
 import { useEffect, type ReactNode } from "react";
 import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
@@ -8,6 +8,8 @@ import { Header } from "@/components/store/Header";
 import { Footer } from "@/components/store/Footer";
 import { CartDrawer } from "@/components/store/CartDrawer";
 import { Toaster } from "@/components/ui/sonner";
+import { CatalogProvider, catalogOptions } from '@/lib/catalog';
+import { supabase } from '@/integrations/supabase/client';
 
 function NotFoundComponent() {
   return (
@@ -42,6 +44,7 @@ function ErrorComponent({ error, reset }: ErrorComponentProps) {
 }
 
 export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()({
+  loader: ({ context }) => context.queryClient.ensureQueryData(catalogOptions()).then(() => undefined),
   head: () => ({
     meta: [
       { charSet: "utf-8" },
@@ -74,15 +77,27 @@ function RootShell({ children }: { children: ReactNode }) {
 
 function RootComponent() {
   const { queryClient } = Route.useRouteContext();
+  const router = useRouter();
+  const path = useLocation({ select: location => location.pathname });
+  const admin = path === '/auth' || path === '/admin' || path.startsWith('/admin/');
+  useEffect(() => {
+    const { data } = supabase.auth.onAuthStateChange(event => {
+      if (!['SIGNED_IN', 'SIGNED_OUT', 'USER_UPDATED'].includes(event)) return;
+      if (event === 'SIGNED_OUT') { void queryClient.cancelQueries(); queryClient.clear(); }
+      void router.invalidate();
+      if (event !== 'SIGNED_OUT') void queryClient.invalidateQueries();
+    });
+    return () => data.subscription.unsubscribe();
+  }, [queryClient, router]);
   return (
     <QueryClientProvider client={queryClient}>
-      <CartProvider>
-        <Header />
+      <CatalogProvider><CartProvider>
+        {!admin && <Header />}
         <Outlet />
-        <Footer />
-        <CartDrawer />
+        {!admin && <Footer />}
+        {!admin && <CartDrawer />}
         <Toaster position="bottom-center" />
-      </CartProvider>
+      </CartProvider></CatalogProvider>
     </QueryClientProvider>
   );
 }

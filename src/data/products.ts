@@ -10,10 +10,13 @@ import catEyeNecklaceWorn from "@/assets/cat-eye-necklace-worn.webp.asset.json";
 export type ProductCategory = "Jewellery" | "Bags" | "Sunglasses" | "Accessories" | "Lifestyle";
 
 export type Product = {
-  id: number;
+  id: number | string;
   slug: string;
   name: string;
-  category: ProductCategory;
+  category: string;
+  categorySlug?: string;
+  currency?: string;
+  regularPrice?: number;
   price: number;
   image: string;
   gallery: string[];
@@ -242,6 +245,6 @@ export function getProduct(slug: string) {
   return products.find((product) => product.slug === slug);
 }
 
-export function formatPrice(value: number) {
-  return new Intl.NumberFormat("en-GB", { style: "currency", currency: "GBP" }).format(value);
+export function formatPrice(value: number, currency = "GBP") {
+  return new Intl.NumberFormat("en-GB", { style: "currency", currency }).format(value);
 }

@@ -3,10 +3,14 @@ import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { ChevronDown, SlidersHorizontal } from "lucide-react";
 import { ProductCard } from "@/components/store/ProductCard";
 import { getCollection, getCollectionProducts } from "@/data/products";
+import { getStoreCatalog } from '@/lib/catalog.functions';
+import { useCatalog } from '@/lib/catalog';
 
 export const Route = createFileRoute("/collections/$handle")({
-  loader: ({ params }) => {
-    const collection = getCollection(params.handle);
+  loader: async ({ params }) => {
+    const catalog = await getStoreCatalog();
+    const custom = catalog.categories.find(c => c.slug === params.handle);
+    const collection = getCollection(params.handle) ?? (custom ? { title: custom.name, eyebrow: 'The ALORII edit', description: custom.description ?? '' } : undefined);
     if (!collection) throw notFound();
     return { collection };
   },
@@ -19,13 +23,14 @@ export const Route = createFileRoute("/collections/$handle")({
 });
 
 function CollectionPage() {
+  const { products } = useCatalog();
   const { collection } = Route.useLoaderData();
   const { handle } = Route.useParams();
   const [price, setPrice] = useState("all");
   const [availability, setAvailability] = useState("all");
   const [category, setCategory] = useState("all");
   const [sort, setSort] = useState("featured");
-  const baseProducts = getCollectionProducts(handle);
+  const baseProducts = products.filter(p => handle === 'all' || (handle === 'new-arrivals' ? p.isNew : handle === 'best-sellers' ? p.bestseller : (p.categorySlug ?? p.category.toLowerCase()) === handle));
   const showCategories = ["all", "new-arrivals", "best-sellers"].includes(handle);
 
   const visibleProducts = useMemo(() => {
@@ -35,7 +40,7 @@ function CollectionPage() {
       const categoryMatch = category === "all" || product.category === category;
       return priceMatch && stockMatch && categoryMatch;
     });
-    return [...filtered].sort((a, b) => sort === "price-low" ? a.price - b.price : sort === "price-high" ? b.price - a.price : sort === "name" ? a.name.localeCompare(b.name) : a.id - b.id);
+    return [...filtered].sort((a, b) => sort === "price-low" ? a.price - b.price : sort === "price-high" ? b.price - a.price : sort === "name" ? a.name.localeCompare(b.name) : 0);
   }, [availability, baseProducts, category, price, sort]);
 
   function resetFilters() { setPrice("all"); setAvailability("all"); setCategory("all"); setSort("featured"); }
