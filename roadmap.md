@@ -20,3 +20,7 @@
 - [ ] Connect published catalogue changes without altering sample prices or storefront styling
 - [ ] Test validation, unauthorized access, and dashboard interactions
 - [ ] Verify live administrator login, saves, uploads, and stock updates (requires owner sign-in)
+
+## Selected security fixes
+- [x] Keep product photos private and issue temporary links only for published catalogue items
+- [ ] Enable leaked-password protection in Supabase Auth settings (owner dashboard action)

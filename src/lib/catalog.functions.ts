@@ -9,13 +9,14 @@ export const getStoreCatalog = createServerFn({ method: 'GET' }).handler(async (
     client.from('categories').select('id,name,slug,description').eq('is_active', true).limit(500),
   ]);
   if (items.error || categories.error) throw new Error('The store catalogue could not load. Please try again.');
+  const { supabaseAdmin } = await import('@/integrations/supabase/client.server');
   const live: Product[] = [];
   for (const item of items.data ?? []) {
     const category = categories.data?.find(c => c.id === item.category_id);
     if (!category) continue;
     const gallery = await Promise.all(item.product_images.map(async image => {
       if (!image.startsWith('storage:')) return image;
-      const result = await client.storage.from('product-images').createSignedUrl(image.slice(8), 3600);
+      const result = await supabaseAdmin.storage.from('product-images').createSignedUrl(image.slice(8), 3600);
       return result.data?.signedUrl ?? '';
     }));
     live.push({ id: item.id, slug: item.id, name: item.name, category: category.name, categorySlug: category.slug,

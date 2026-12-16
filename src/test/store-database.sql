@@ -9,6 +9,14 @@ DECLARE
   quantity integer;
   adjustment_count integer;
 BEGIN
+  IF EXISTS(
+    SELECT 1 FROM pg_policies
+    WHERE schemaname='storage' AND tablename='objects' AND cmd='SELECT'
+      AND ('anon'::name=ANY(roles) OR qual NOT ILIKE '%auth.uid()%')
+  ) THEN
+    RAISE EXCEPTION 'Storage allows a public or unbound photo read';
+  END IF;
+
   BEGIN
     INSERT INTO public.categories(id, name, slug) VALUES(category, 'Database test', 'test-' || category);
     INSERT INTO public.products(id, name, sku, category_id, price, currency, stock_quantity, is_published)
@@ -104,6 +112,6 @@ BEGIN
 
     RAISE EXCEPTION USING ERRCODE='ZX001', MESSAGE='rollback test fixtures';
   EXCEPTION WHEN SQLSTATE 'ZX001' THEN
-    RAISE NOTICE 'PASS: inventory synchronization/history, pricing/currency validation, order snapshots/totals/statuses, visitor visibility, unrelated order privacy, and non-admin write/role restrictions';
+    RAISE NOTICE 'PASS: private photo access, inventory synchronization/history, pricing/currency validation, order snapshots/totals/statuses, visitor visibility, unrelated order privacy, and non-admin write/role restrictions';
   END;
 END $$;
