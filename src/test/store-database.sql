@@ -6,9 +6,16 @@ DECLARE
   draft uuid := gen_random_uuid();
   variant uuid := gen_random_uuid();
   order_record uuid := gen_random_uuid();
+  admin_user uuid;
+  admin_category uuid := gen_random_uuid();
+  admin_product uuid := gen_random_uuid();
+  admin_variant uuid := gen_random_uuid();
   quantity integer;
   adjustment_count integer;
 BEGIN
+  SELECT user_id INTO admin_user FROM public.user_roles WHERE role='admin' LIMIT 1;
+  IF admin_user IS NULL THEN RAISE EXCEPTION 'An assigned administrator is required for the admin access regression test'; END IF;
+
   IF EXISTS(
     SELECT 1 FROM pg_policies
     WHERE schemaname='storage' AND tablename='objects' AND cmd='SELECT'
@@ -108,10 +115,51 @@ BEGIN
       INSERT INTO public.user_roles(user_id, role) VALUES(auth.uid(), 'admin');
       RAISE EXCEPTION 'Customer can grant themselves admin access';
     EXCEPTION WHEN insufficient_privilege THEN NULL; END;
+    IF EXISTS(SELECT 1 FROM storage.objects WHERE bucket_id='product-images') THEN
+      RAISE EXCEPTION 'Customer can read private product-photo records';
+    END IF;
+    BEGIN
+      INSERT INTO storage.objects(bucket_id, name) VALUES('product-images', 'unauthorized-test-photo.jpg');
+      RAISE EXCEPTION 'Customer can upload product photos';
+    EXCEPTION WHEN insufficient_privilege THEN NULL; END;
+    RESET ROLE;
+
+    PERFORM set_config('request.jwt.claim.sub', admin_user::text, true);
+    SET LOCAL ROLE authenticated;
+    INSERT INTO public.categories(id, name, slug) VALUES(admin_category, 'Admin test category', 'admin-test-' || admin_category);
+    UPDATE public.categories SET name='Admin test category edited', is_active=false WHERE id=admin_category;
+    DELETE FROM public.categories WHERE id=admin_category;
+
+    INSERT INTO public.products(id, name, sku, category_id, price, currency, stock_quantity, is_published)
+    VALUES(admin_product, 'Admin test product', 'admin-test-' || admin_product, category, 42, 'CAD', 0, false);
+    UPDATE public.products SET name='Admin test product edited', price=44, is_published=true WHERE id=admin_product;
+    UPDATE public.products SET is_published=false WHERE id=admin_product;
+    UPDATE public.inventory SET stock_quantity=7 WHERE product_id=admin_product AND variant_id IS NULL;
+    SELECT stock_quantity INTO quantity FROM public.products WHERE id=admin_product;
+    IF quantity IS DISTINCT FROM 7 THEN RAISE EXCEPTION 'Administrator inventory update did not synchronize to product'; END IF;
+    IF NOT EXISTS(
+      SELECT 1 FROM public.inventory_adjustments a JOIN public.inventory i ON i.id=a.inventory_id
+      WHERE i.product_id=admin_product AND a.previous_quantity=0 AND a.new_quantity=7 AND a.adjusted_by=admin_user
+    ) THEN RAISE EXCEPTION 'Administrator stock adjustment was not recorded'; END IF;
+
+    INSERT INTO public.product_variants(id, product_id, sku, size, colour, price_adjustment)
+    VALUES(admin_variant, admin_product, 'admin-test-' || admin_variant, 'M', 'Gold', 2.50);
+    UPDATE public.product_variants SET size='L', price_adjustment=3 WHERE id=admin_variant;
+    DELETE FROM public.product_variants WHERE id=admin_variant;
+    DELETE FROM public.products WHERE id=admin_product;
+
+    BEGIN
+      DELETE FROM public.categories WHERE id=category;
+      RAISE EXCEPTION 'A category assigned to products was deleted';
+    EXCEPTION WHEN foreign_key_violation THEN NULL; END;
+
+    INSERT INTO storage.objects(bucket_id, name) VALUES('product-images', admin_user || '/admin-rls-test-' || admin_product || '.jpg');
+    UPDATE storage.objects SET name=admin_user || '/admin-rls-test-renamed-' || admin_product || '.jpg' WHERE bucket_id='product-images' AND name=admin_user || '/admin-rls-test-' || admin_product || '.jpg';
+    DELETE FROM storage.objects WHERE bucket_id='product-images' AND name=admin_user || '/admin-rls-test-renamed-' || admin_product || '.jpg';
     RESET ROLE;
 
     RAISE EXCEPTION USING ERRCODE='ZX001', MESSAGE='rollback test fixtures';
   EXCEPTION WHEN SQLSTATE 'ZX001' THEN
-    RAISE NOTICE 'PASS: private photo access, inventory synchronization/history, pricing/currency validation, order snapshots/totals/statuses, visitor visibility, unrelated order privacy, and non-admin write/role restrictions';
+    RAISE NOTICE 'PASS: private photo access, inventory synchronization/history, pricing/currency validation, order snapshots/totals/statuses, visitor visibility, unrelated order privacy, non-admin write/role restrictions, and admin category/product/variant/stock/photo policies';
   END;
 END $$;
