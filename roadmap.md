@@ -6,7 +6,7 @@
 - [x] Add and inspect custom editorial and product photography
 - [x] Test shopping-bag rules and verify the main browsing flow
 
-## Supabase store database
+## AWS store database
 
 - [x] Inspect the connected database and existing storefront without changing its design
 - [x] Create the catalogue, inventory, customer, address, order, and order-item tables
@@ -14,7 +14,7 @@
 - [x] Verify the migrated schema, security rules, and storefront build
 
 ## Admin dashboard
-- [ ] Add secure login and administrator-only pages using existing Supabase roles
+- [ ] Add secure login and administrator-only pages using store roles
 - [ ] Add product/category management and private image uploads
 - [ ] Add stock editing, history, and low-stock warnings
 - [ ] Connect published catalogue changes without altering sample prices or storefront styling
@@ -23,4 +23,3 @@
 
 ## Selected security fixes
 - [x] Keep product photos private and issue temporary links only for published catalogue items
-- [ ] Enable leaked-password protection in Supabase Auth settings (owner dashboard action)

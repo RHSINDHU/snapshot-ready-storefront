@@ -7,14 +7,42 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
+# Dependencies
 node_modules
+.pnp
+.pnp.js
+
+# Build output
 dist
 dist-ssr
+build
+out
+.next/
 .output
 .vinxi
 .tanstack/**
 .nitro
-*.local
+*.tsbuildinfo
+
+# Tests & coverage
+coverage
+.nyc_output
+
+# Runtime data / uploads
+uploads/
+*.sqlite
+*.sqlite3
+*.db
+
+# Caches
+.cache/
+.turbo/
+.eslintcache
+
+# Environment variables (never commit secrets)
+.env
+.env.*
+!.env.example
 
 # Wrangler / Cloudflare
 .wrangler/
@@ -30,3 +58,4 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+*.local

@@ -1,5 +1,5 @@
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
-import { Outlet, Link, createRootRouteWithContext, useRouter, useLocation, HeadContent, Scripts, type ErrorComponentProps } from "@tanstack/react-router";
+import { Outlet, Link, createRootRouteWithContext, useRouter, HeadContent, Scripts, type ErrorComponentProps } from "@tanstack/react-router";
 import { useEffect, type ReactNode } from "react";
 import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
@@ -9,7 +9,6 @@ import { Footer } from "@/components/store/Footer";
 import { CartDrawer } from "@/components/store/CartDrawer";
 import { Toaster } from "@/components/ui/sonner";
 import { CatalogProvider, catalogOptions } from '@/lib/catalog';
-import { supabase } from '@/integrations/supabase/client';
 
 function NotFoundComponent() {
   return (
@@ -77,25 +76,13 @@ function RootShell({ children }: { children: ReactNode }) {
 
 function RootComponent() {
   const { queryClient } = Route.useRouteContext();
-  const router = useRouter();
-  const path = useLocation({ select: location => location.pathname });
-  const admin = path === '/auth' || path === '/admin' || path.startsWith('/admin/');
-  useEffect(() => {
-    const { data } = supabase.auth.onAuthStateChange(event => {
-      if (!['SIGNED_IN', 'SIGNED_OUT', 'USER_UPDATED'].includes(event)) return;
-      if (event === 'SIGNED_OUT') { void queryClient.cancelQueries(); queryClient.clear(); }
-      void router.invalidate();
-      if (event !== 'SIGNED_OUT') void queryClient.invalidateQueries();
-    });
-    return () => data.subscription.unsubscribe();
-  }, [queryClient, router]);
   return (
     <QueryClientProvider client={queryClient}>
       <CatalogProvider><CartProvider>
-        {!admin && <Header />}
+        <Header />
         <Outlet />
-        {!admin && <Footer />}
-        {!admin && <CartDrawer />}
+        <Footer />
+        <CartDrawer />
         <Toaster position="bottom-center" />
       </CartProvider></CatalogProvider>
     </QueryClientProvider>
