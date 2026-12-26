@@ -140,10 +140,10 @@ export const useResendVerificationEmail = () => {
   const { t } = useTranslation('common');
   return useMutation(userClient.resendVerificationEmail, {
     onSuccess: () => {
-      toast.success(t('common:PICKBAZAR_MESSAGE.EMAIL_SENT_SUCCESSFUL'));
+      toast.success(t('common:ALORII_MESSAGE.EMAIL_SENT_SUCCESSFUL'));
     },
     onError: () => {
-      toast(t('common:PICKBAZAR_MESSAGE.EMAIL_SENT_FAILED'));
+      toast(t('common:ALORII_MESSAGE.EMAIL_SENT_FAILED'));
     },
   });
 };
@@ -160,7 +160,7 @@ export const useLicenseKeyMutation = () => {
       }, 1000);
     },
     onError: () => {
-      toast.error(t('common:PICKBAZAR_MESSAGE.INVALID_LICENSE_KEY'));
+      toast.error(t('common:ALORII_MESSAGE.INVALID_LICENSE_KEY'));
     },
   });
 };

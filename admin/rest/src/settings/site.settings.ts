@@ -7,18 +7,18 @@ import {
 import { Routes } from '@/config/routes';
 
 export const siteSettings = {
-  name: 'PickBazar',
+  name: 'ALORII',
   description: '',
   logo: {
-    url: '/logo.svg',
-    alt: 'PickBazar',
+    url: '/logo-wordmark.png',
+    alt: 'ALORII',
     href: '/',
     width: 138,
     height: 34,
   },
   collapseLogo: {
-    url: '/collapse-logo.svg',
-    alt: 'P',
+    url: '/logo-mark.png',
+    alt: 'ALORII',
     href: '/',
     width: 32,
     height: 32,

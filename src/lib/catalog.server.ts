@@ -43,10 +43,10 @@ export async function listStoreCatalog(): Promise<{ products: Product[]; categor
     const { storePool } = await import('./db.server');
     const pool = storePool();
     const [categories] = await pool.query<CategoryRow[]>(
-      'SELECT id, name, slug, description FROM categories WHERE is_active = 1 ORDER BY name',
+      'SELECT id, name, slug, description FROM store_categories WHERE is_active = 1 ORDER BY name',
     );
     const [items] = await pool.query<ProductRow[]>(
-      'SELECT id, name, description, category_id, price, currency, sale_price, product_images, material, available_sizes, available_colours, stock_quantity, is_featured, created_at FROM products WHERE is_published = 1 ORDER BY created_at DESC LIMIT 1000',
+      'SELECT id, name, description, category_id, price, currency, sale_price, product_images, material, available_sizes, available_colours, stock_quantity, is_featured, created_at FROM store_products WHERE is_published = 1 ORDER BY created_at DESC LIMIT 1000',
     );
     const products: Product[] = [];
     for (const item of items) {

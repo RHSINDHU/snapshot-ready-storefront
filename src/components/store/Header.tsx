@@ -65,8 +65,8 @@ export function Header() {
             </Sheet>
           </div>
 
-          <Link to="/" aria-label="ALORII home" className="font-display text-[1.75rem] font-medium tracking-[0.23em] sm:text-3xl lg:flex-1">
-            ALORII
+          <Link to="/" aria-label="ALORII home" className="flex items-center lg:flex-1">
+            <img src="/logo-wordmark.png" alt="ALORII" className="h-8 w-auto" />
           </Link>
 
           <nav aria-label="Main navigation" className="hidden items-center gap-6 lg:flex xl:gap-8">

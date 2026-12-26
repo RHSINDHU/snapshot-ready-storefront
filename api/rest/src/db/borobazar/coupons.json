@@ -6,8 +6,8 @@
     "description": null,
     "image": {
       "id": 933,
-      "original": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/933/2x2x.png",
-      "thumbnail": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/933/conversions/2x2x-thumbnail.jpg"
+      "original": "https://alorii-files.s3.us-east-2.amazonaws.com/933/2x2x.png",
+      "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/933/conversions/2x2x-thumbnail.jpg"
     },
     "type": "fixed",
     "amount": 2,
@@ -28,8 +28,8 @@
     "description": null,
     "image": {
       "id": 932,
-      "original": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/932/8x2x.png",
-      "thumbnail": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/932/conversions/8x2x-thumbnail.jpg"
+      "original": "https://alorii-files.s3.us-east-2.amazonaws.com/932/8x2x.png",
+      "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/932/conversions/8x2x-thumbnail.jpg"
     },
     "type": "fixed",
     "amount": 8,
@@ -50,8 +50,8 @@
     "description": null,
     "image": {
       "id": 931,
-      "original": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/931/12x2x.png",
-      "thumbnail": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/931/conversions/12x2x-thumbnail.jpg"
+      "original": "https://alorii-files.s3.us-east-2.amazonaws.com/931/12x2x.png",
+      "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/931/conversions/12x2x-thumbnail.jpg"
     },
     "type": "fixed",
     "amount": 12,
@@ -72,8 +72,8 @@
     "description": null,
     "image": {
       "id": 930,
-      "original": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/930/15x2x.png",
-      "thumbnail": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/930/conversions/15x2x-thumbnail.jpg"
+      "original": "https://alorii-files.s3.us-east-2.amazonaws.com/930/15x2x.png",
+      "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/930/conversions/15x2x-thumbnail.jpg"
     },
     "type": "fixed",
     "amount": 15,
@@ -94,8 +94,8 @@
     "description": null,
     "image": {
       "id": 929,
-      "original": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/929/18x2x.png",
-      "thumbnail": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/929/conversions/18x2x-thumbnail.jpg"
+      "original": "https://alorii-files.s3.us-east-2.amazonaws.com/929/18x2x.png",
+      "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/929/conversions/18x2x-thumbnail.jpg"
     },
     "type": "fixed",
     "amount": 18,
@@ -116,8 +116,8 @@
     "description": null,
     "image": {
       "id": 928,
-      "original": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/928/20x2x.png",
-      "thumbnail": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/928/conversions/20x2x-thumbnail.jpg"
+      "original": "https://alorii-files.s3.us-east-2.amazonaws.com/928/20x2x.png",
+      "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/928/conversions/20x2x-thumbnail.jpg"
     },
     "type": "fixed",
     "amount": 20,
@@ -138,8 +138,8 @@
     "description": null,
     "image": {
       "id": 927,
-      "original": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/927/10x2x.png",
-      "thumbnail": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/927/conversions/10x2x-thumbnail.jpg"
+      "original": "https://alorii-files.s3.us-east-2.amazonaws.com/927/10x2x.png",
+      "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/927/conversions/10x2x-thumbnail.jpg"
     },
     "type": "fixed",
     "amount": 10,
@@ -160,8 +160,8 @@
     "description": null,
     "image": {
       "id": 926,
-      "original": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/926/6x2x.png",
-      "thumbnail": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/926/conversions/6x2x-thumbnail.jpg"
+      "original": "https://alorii-files.s3.us-east-2.amazonaws.com/926/6x2x.png",
+      "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/926/conversions/6x2x-thumbnail.jpg"
     },
     "type": "fixed",
     "amount": 6,
@@ -182,8 +182,8 @@
     "description": null,
     "image": {
       "id": 925,
-      "original": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/925/5x2x.png",
-      "thumbnail": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/925/conversions/5x2x-thumbnail.jpg"
+      "original": "https://alorii-files.s3.us-east-2.amazonaws.com/925/5x2x.png",
+      "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/925/conversions/5x2x-thumbnail.jpg"
     },
     "type": "fixed",
     "amount": 5,
@@ -204,8 +204,8 @@
     "description": null,
     "image": {
       "id": 924,
-      "original": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/924/4x2x.png",
-      "thumbnail": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/924/conversions/4x2x-thumbnail.jpg"
+      "original": "https://alorii-files.s3.us-east-2.amazonaws.com/924/4x2x.png",
+      "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/924/conversions/4x2x-thumbnail.jpg"
     },
     "type": "fixed",
     "amount": 4,

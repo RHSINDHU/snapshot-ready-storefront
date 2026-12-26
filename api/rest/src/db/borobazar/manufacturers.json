@@ -5,13 +5,13 @@
     "is_approved": 1,
     "image": {
       "id": 1410,
-      "original": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1410/Publisher-logo-2.png",
-      "thumbnail": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1410/conversions/Publisher-logo-2-thumbnail.jpg"
+      "original": "https://alorii-files.s3.us-east-2.amazonaws.com/1410/Publisher-logo-2.png",
+      "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/1410/conversions/Publisher-logo-2-thumbnail.jpg"
     },
     "cover_image": {
       "id": 1388,
-      "original": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1388/Publisher-banner-2.png",
-      "thumbnail": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1388/conversions/Publisher-banner-2-thumbnail.jpg"
+      "original": "https://alorii-files.s3.us-east-2.amazonaws.com/1388/Publisher-banner-2.png",
+      "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/1388/conversions/Publisher-banner-2-thumbnail.jpg"
     },
     "slug": "too-cool-publication",
     "language": "en",
@@ -63,13 +63,13 @@
     "is_approved": 1,
     "image": {
       "id": 1409,
-      "original": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1409/Publisher-logo-1.png",
-      "thumbnail": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1409/conversions/Publisher-logo-1-thumbnail.jpg"
+      "original": "https://alorii-files.s3.us-east-2.amazonaws.com/1409/Publisher-logo-1.png",
+      "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/1409/conversions/Publisher-logo-1-thumbnail.jpg"
     },
     "cover_image": {
       "id": 1386,
-      "original": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1386/Publisher-banner-1.png",
-      "thumbnail": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1386/conversions/Publisher-banner-1-thumbnail.jpg"
+      "original": "https://alorii-files.s3.us-east-2.amazonaws.com/1386/Publisher-banner-1.png",
+      "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/1386/conversions/Publisher-banner-1-thumbnail.jpg"
     },
     "slug": "jeremy-publications",
     "language": "en",
@@ -121,13 +121,13 @@
     "is_approved": 1,
     "image": {
       "id": 1408,
-      "original": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1408/Publisher-logo-3.png",
-      "thumbnail": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1408/conversions/Publisher-logo-3-thumbnail.jpg"
+      "original": "https://alorii-files.s3.us-east-2.amazonaws.com/1408/Publisher-logo-3.png",
+      "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/1408/conversions/Publisher-logo-3-thumbnail.jpg"
     },
     "cover_image": {
       "id": 1390,
-      "original": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1390/Publisher-banner-3.png",
-      "thumbnail": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1390/conversions/Publisher-banner-3-thumbnail.jpg"
+      "original": "https://alorii-files.s3.us-east-2.amazonaws.com/1390/Publisher-banner-3.png",
+      "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/1390/conversions/Publisher-banner-3-thumbnail.jpg"
     },
     "slug": "wonder-publications",
     "language": "en",
@@ -179,13 +179,13 @@
     "is_approved": 1,
     "image": {
       "id": 1407,
-      "original": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1407/Publisher-logo-4.png",
-      "thumbnail": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1407/conversions/Publisher-logo-4-thumbnail.jpg"
+      "original": "https://alorii-files.s3.us-east-2.amazonaws.com/1407/Publisher-logo-4.png",
+      "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/1407/conversions/Publisher-logo-4-thumbnail.jpg"
     },
     "cover_image": {
       "id": 1392,
-      "original": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1392/Publisher-banner-4.png",
-      "thumbnail": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1392/conversions/Publisher-banner-4-thumbnail.jpg"
+      "original": "https://alorii-files.s3.us-east-2.amazonaws.com/1392/Publisher-banner-4.png",
+      "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/1392/conversions/Publisher-banner-4-thumbnail.jpg"
     },
     "slug": "super-publication",
     "language": "en",
@@ -224,13 +224,13 @@
     "is_approved": 1,
     "image": {
       "id": 1406,
-      "original": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1406/Publisher-logo-5.png",
-      "thumbnail": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1406/conversions/Publisher-logo-5-thumbnail.jpg"
+      "original": "https://alorii-files.s3.us-east-2.amazonaws.com/1406/Publisher-logo-5.png",
+      "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/1406/conversions/Publisher-logo-5-thumbnail.jpg"
     },
     "cover_image": {
       "id": 1394,
-      "original": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1394/Publisher-banner-5.png",
-      "thumbnail": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1394/conversions/Publisher-banner-5-thumbnail.jpg"
+      "original": "https://alorii-files.s3.us-east-2.amazonaws.com/1394/Publisher-banner-5.png",
+      "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/1394/conversions/Publisher-banner-5-thumbnail.jpg"
     },
     "slug": "poppy-publication",
     "language": "en",
@@ -282,13 +282,13 @@
     "is_approved": 1,
     "image": {
       "id": 1405,
-      "original": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1405/Publisher-logo-6.png",
-      "thumbnail": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1405/conversions/Publisher-logo-6-thumbnail.jpg"
+      "original": "https://alorii-files.s3.us-east-2.amazonaws.com/1405/Publisher-logo-6.png",
+      "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/1405/conversions/Publisher-logo-6-thumbnail.jpg"
     },
     "cover_image": {
       "id": 1396,
-      "original": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1396/Publisher-banner-6.png",
-      "thumbnail": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1396/conversions/Publisher-banner-6-thumbnail.jpg"
+      "original": "https://alorii-files.s3.us-east-2.amazonaws.com/1396/Publisher-banner-6.png",
+      "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/1396/conversions/Publisher-banner-6-thumbnail.jpg"
     },
     "slug": "abc-publication",
     "language": "en",
@@ -340,13 +340,13 @@
     "is_approved": 1,
     "image": {
       "id": 1560,
-      "original": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1560/Publisher-logo-8.png",
-      "thumbnail": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1560/conversions/Publisher-logo-8-thumbnail.jpg"
+      "original": "https://alorii-files.s3.us-east-2.amazonaws.com/1560/Publisher-logo-8.png",
+      "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/1560/conversions/Publisher-logo-8-thumbnail.jpg"
     },
     "cover_image": {
       "id": 1559,
-      "original": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1559/Publisher-banner-8.png",
-      "thumbnail": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1559/conversions/Publisher-banner-8-thumbnail.jpg"
+      "original": "https://alorii-files.s3.us-east-2.amazonaws.com/1559/Publisher-banner-8.png",
+      "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/1559/conversions/Publisher-banner-8-thumbnail.jpg"
     },
     "slug": "be-publication",
     "language": "en",
@@ -398,13 +398,13 @@
     "is_approved": 1,
     "image": {
       "id": 1562,
-      "original": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1562/Publisher-logo-9.png",
-      "thumbnail": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1562/conversions/Publisher-logo-9-thumbnail.jpg"
+      "original": "https://alorii-files.s3.us-east-2.amazonaws.com/1562/Publisher-logo-9.png",
+      "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/1562/conversions/Publisher-logo-9-thumbnail.jpg"
     },
     "cover_image": {
       "id": 1561,
-      "original": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1561/Publisher-banner-9.png",
-      "thumbnail": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1561/conversions/Publisher-banner-9-thumbnail.jpg"
+      "original": "https://alorii-files.s3.us-east-2.amazonaws.com/1561/Publisher-banner-9.png",
+      "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/1561/conversions/Publisher-banner-9-thumbnail.jpg"
     },
     "slug": "odien-publication",
     "language": "en",
@@ -456,13 +456,13 @@
     "is_approved": 1,
     "image": {
       "id": 1563,
-      "original": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1563/Publisher-logo-10.png",
-      "thumbnail": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1563/conversions/Publisher-logo-10-thumbnail.jpg"
+      "original": "https://alorii-files.s3.us-east-2.amazonaws.com/1563/Publisher-logo-10.png",
+      "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/1563/conversions/Publisher-logo-10-thumbnail.jpg"
     },
     "cover_image": {
       "id": 1564,
-      "original": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1564/Publisher-banner-10.png",
-      "thumbnail": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1564/conversions/Publisher-banner-10-thumbnail.jpg"
+      "original": "https://alorii-files.s3.us-east-2.amazonaws.com/1564/Publisher-banner-10.png",
+      "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/1564/conversions/Publisher-banner-10-thumbnail.jpg"
     },
     "slug": "facny-publication",
     "language": "en",

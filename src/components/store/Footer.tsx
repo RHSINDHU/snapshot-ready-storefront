@@ -6,7 +6,9 @@ export function Footer() {
     <footer className="bg-primary text-primary-foreground">
       <div className="mx-auto grid max-w-[1500px] gap-12 px-6 py-16 sm:px-10 md:grid-cols-2 lg:grid-cols-[1.5fr_1fr_1fr_1fr] lg:px-12 lg:py-20">
         <div>
-          <Link to="/" className="font-display text-4xl font-medium tracking-[0.22em]">ALORII</Link>
+          <Link to="/" aria-label="ALORII home" className="inline-block">
+            <img src="/logo-emblem.png" alt="ALORII" className="size-28" />
+          </Link>
           <p className="mt-5 max-w-xs font-display text-2xl italic leading-7 opacity-85">Everyday elegance.<br />Beautifully curated.</p>
           <div className="mt-7 flex gap-3">
             <a href="https://www.instagram.com/" target="_blank" rel="noreferrer" aria-label="Instagram" className="border border-primary-foreground/25 p-2.5 transition-colors hover:bg-primary-foreground hover:text-primary"><Instagram className="size-4" strokeWidth={1.5} /></a>

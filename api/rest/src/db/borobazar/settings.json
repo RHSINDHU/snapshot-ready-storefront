@@ -14,13 +14,13 @@
     },
     "logo": {
       "id": "862",
-      "original": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/860/PickBazar.png",
-      "thumbnail": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/860/conversions/PickBazar-thumbnail.jpg"
+      "original": "https://alorii-files.s3.us-east-2.amazonaws.com/860/ALORII.png",
+      "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/860/conversions/ALORII-thumbnail.jpg"
     },
     "useOtp": false,
     "currency": "USD",
     "taxClass": 1,
-    "siteTitle": "Pickbazar",
+    "siteTitle": "ALORII",
     "deliveryTime": [
       {
         "title": "Express Delivery",

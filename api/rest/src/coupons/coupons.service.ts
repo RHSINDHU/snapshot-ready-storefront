@@ -87,9 +87,9 @@ export class CouponsService {
         image: {
           id: 925,
           original:
-            'https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/925/5x2x.png',
+            'https://alorii-files.s3.us-east-2.amazonaws.com/925/5x2x.png',
           thumbnail:
-            'https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/925/conversions/5x2x-thumbnail.jpg',
+            'https://alorii-files.s3.us-east-2.amazonaws.com/925/conversions/5x2x-thumbnail.jpg',
         },
         type: 'fixed',
         amount: 5,

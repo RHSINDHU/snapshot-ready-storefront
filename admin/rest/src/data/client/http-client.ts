@@ -2,6 +2,7 @@ import axios from 'axios';
 import Cookies from 'js-cookie';
 import Router from 'next/router';
 import invariant from 'tiny-invariant';
+import { AUTH_CRED } from '@/utils/constants';
 
 invariant(
   process.env.NEXT_PUBLIC_REST_API_ENDPOINT,
@@ -15,9 +16,8 @@ const Axios = axios.create({
   },
 });
 // Change request data/error
-const AUTH_TOKEN_KEY = process.env.NEXT_PUBLIC_AUTH_TOKEN_KEY ?? 'authToken';
 Axios.interceptors.request.use((config) => {
-  const cookies = Cookies.get(AUTH_TOKEN_KEY);
+  const cookies = Cookies.get(AUTH_CRED);
   let token = '';
   if (cookies) {
     token = JSON.parse(cookies)['token'];
@@ -38,9 +38,9 @@ Axios.interceptors.response.use(
       (error.response && error.response.status === 401) ||
       (error.response && error.response.status === 403) ||
       (error.response &&
-        error.response.data.message === 'PICKBAZAR_ERROR.NOT_AUTHORIZED')
+        error.response.data.message === 'ALORII_ERROR.NOT_AUTHORIZED')
     ) {
-      Cookies.remove(AUTH_TOKEN_KEY);
+      Cookies.remove(AUTH_CRED);
       Router.reload();
     }
     return Promise.reject(error);

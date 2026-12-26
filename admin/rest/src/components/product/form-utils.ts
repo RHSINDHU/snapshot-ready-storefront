@@ -132,6 +132,8 @@ export function getProductDefaultValues(
   } = product;
   return cloneDeep({
     ...product,
+    categories: (product as any).categories ?? [],
+    tags: (product as any).tags ?? [],
     product_type: productTypeOptions.find(
       (option) => product_type === option.value,
     ),
@@ -255,8 +257,8 @@ export function getProductInputValues(
     manufacturer_id: manufacturer?.id,
     type_id: type?.id,
     product_type: product_type?.value,
-    categories: categories.map((category) => category?.id),
-    tags: tags.map((tag) => tag?.id),
+    categories: (categories ?? []).map((category) => category?.id),
+    tags: (tags ?? []).map((tag) => tag?.id),
     image: omitTypename<any>(image),
     gallery: values.gallery?.map((gi: any) => omitTypename(gi)),
 

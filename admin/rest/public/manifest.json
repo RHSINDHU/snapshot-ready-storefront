@@ -1,8 +1,8 @@
 {
-  "name": "PickBazar E-Commerce",
-  "short_name": "PickBazar",
-  "theme_color": "#ffffff",
-  "background_color": "#004740",
+  "name": "ALORII E-Commerce",
+  "short_name": "ALORII",
+  "theme_color": "#F7F3EC",
+  "background_color": "#F7F3EC",
   "display": "fullscreen",
   "orientation": "portrait",
   "scope": "/",

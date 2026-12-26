@@ -13,10 +13,10 @@ export class PaginatorInfo {
   'prev_page_url': string;
 }
 // "current_page": 1,
-//   "first_page_url": "https://pickbazarapi.redq.io/admin/users?page=1",
+//   "first_page_url": "https://api.alorii.test/admin/users?page=1",
 //     "from": 1,
 //     "last_page": 1,
-//     "last_page_url": "https://pickbazarapi.redq.io/admin/users?page=1",
+//     "last_page_url": "https://api.alorii.test/admin/users?page=1",
 //     "links": [
 //         {
 //             "url": null,
@@ -24,7 +24,7 @@ export class PaginatorInfo {
 //             "active": false
 //         },
 //         {
-//             "url": "https://pickbazarapi.redq.io/admin/users?page=1",
+//             "url": "https://api.alorii.test/admin/users?page=1",
 //             "label": "1",
 //             "active": true
 //         },
@@ -35,7 +35,7 @@ export class PaginatorInfo {
 //         }
 //     ],
 //     "next_page_url": null,
-//     "path": "https://pickbazarapi.redq.io/admin/users",
+//     "path": "https://api.alorii.test/admin/users",
 //     "per_page": 15,
 //     "prev_page_url": null,
 //     "to": 12,

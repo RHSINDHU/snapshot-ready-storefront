@@ -33,10 +33,9 @@ export class Type extends CoreEntity {
   @Column({ default: 'en' })
   language: string;
 
- @Column('json', { nullable: true,default: JSON.stringify(['en']) })
+ // MySQL 8 only allows expression defaults on JSON columns, hence the parentheses.
+ @Column('json', { nullable: true, default: () => "('[\"en\"]')" })
   translated_languages: string[];
-// @Column('json', { nullable: true })
-// translated_languages: string[];
 
   // Single image for the type
   @OneToOne(() => Attachment, { nullable: true, onDelete: 'SET NULL' })
@@ -44,11 +43,11 @@ export class Type extends CoreEntity {
   image?: Attachment;
 
   // Promotional sliders as array of attachment IDs
-  @Column('json', { nullable: true, default: () => "'[]'" })
+  @Column('json', { nullable: true, default: () => "('[]')" })
   promotional_sliders: number[]; // Store attachment IDs
 
   // Settings as JSON object
-  @Column('json', { nullable: true, default: () => "'{}'" })
+  @Column('json', { nullable: true, default: () => "('{}')" })
   settings: TypeSettings;
 
 

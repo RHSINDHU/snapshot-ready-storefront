@@ -38,7 +38,8 @@ export class Category extends CoreEntity {
 
     
 
-  @Column('json', { nullable: true, default: JSON.stringify(['en']) })
+  // MySQL 8 only allows expression defaults on JSON columns, hence the parentheses.
+  @Column('json', { nullable: true, default: () => "('[\"en\"]')" })
   translated_languages: string[];
 
     /** 🔹 Relations **/

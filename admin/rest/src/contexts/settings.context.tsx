@@ -4,7 +4,7 @@ export interface State {
 }
 
 const initialState = {
-  siteTitle: 'PickBazar',
+  siteTitle: 'ALORII',
   siteSubtitle: '',
   currency: 'USD',
   currencyOptions: {
@@ -13,8 +13,8 @@ const initialState = {
   },
   logo: {
     id: 1,
-    thumbnail: '/logo.svg',
-    original: '/logo.svg',
+    thumbnail: '/logo-wordmark.png',
+    original: '/logo-wordmark.png',
   },
 };
 

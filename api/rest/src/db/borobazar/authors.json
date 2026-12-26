@@ -5,13 +5,13 @@
     "is_approved": 1,
     "image": {
       "id": 1611,
-      "original": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1611/Author-img-800-%285%29.jpg",
-      "thumbnail": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1611/conversions/Author-img-800-%285%29-thumbnail.jpg"
+      "original": "https://alorii-files.s3.us-east-2.amazonaws.com/1611/Author-img-800-%285%29.jpg",
+      "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/1611/conversions/Author-img-800-%285%29-thumbnail.jpg"
     },
     "cover_image": {
       "id": 1611,
-      "original": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1611/Author-img-800-%285%29.jpg",
-      "thumbnail": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1611/conversions/Author-img-800-%285%29-thumbnail.jpg"
+      "original": "https://alorii-files.s3.us-east-2.amazonaws.com/1611/Author-img-800-%285%29.jpg",
+      "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/1611/conversions/Author-img-800-%285%29-thumbnail.jpg"
     },
     "slug": "james-n-almeida",
     "language": "en",
@@ -34,13 +34,13 @@
     "is_approved": 1,
     "image": {
       "id": 1609,
-      "original": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1609/Author-img-800-%2810%29.jpg",
-      "thumbnail": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1609/conversions/Author-img-800-%2810%29-thumbnail.jpg"
+      "original": "https://alorii-files.s3.us-east-2.amazonaws.com/1609/Author-img-800-%2810%29.jpg",
+      "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/1609/conversions/Author-img-800-%2810%29-thumbnail.jpg"
     },
     "cover_image": {
       "id": 1609,
-      "original": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1609/Author-img-800-%2810%29.jpg",
-      "thumbnail": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1609/conversions/Author-img-800-%2810%29-thumbnail.jpg"
+      "original": "https://alorii-files.s3.us-east-2.amazonaws.com/1609/Author-img-800-%2810%29.jpg",
+      "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/1609/conversions/Author-img-800-%2810%29-thumbnail.jpg"
     },
     "slug": "earnestine-n-pace",
     "language": "en",
@@ -63,13 +63,13 @@
     "is_approved": 1,
     "image": {
       "id": 1607,
-      "original": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1607/Author-img-800-%281%29.jpg",
-      "thumbnail": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1607/conversions/Author-img-800-%281%29-thumbnail.jpg"
+      "original": "https://alorii-files.s3.us-east-2.amazonaws.com/1607/Author-img-800-%281%29.jpg",
+      "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/1607/conversions/Author-img-800-%281%29-thumbnail.jpg"
     },
     "cover_image": {
       "id": 1607,
-      "original": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1607/Author-img-800-%281%29.jpg",
-      "thumbnail": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1607/conversions/Author-img-800-%281%29-thumbnail.jpg"
+      "original": "https://alorii-files.s3.us-east-2.amazonaws.com/1607/Author-img-800-%281%29.jpg",
+      "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/1607/conversions/Author-img-800-%281%29-thumbnail.jpg"
     },
     "slug": "brandon-t-trigg",
     "language": "en",
@@ -92,13 +92,13 @@
     "is_approved": 1,
     "image": {
       "id": 1605,
-      "original": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1605/Author-img-800-%286%29.jpg",
-      "thumbnail": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1605/conversions/Author-img-800-%286%29-thumbnail.jpg"
+      "original": "https://alorii-files.s3.us-east-2.amazonaws.com/1605/Author-img-800-%286%29.jpg",
+      "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/1605/conversions/Author-img-800-%286%29-thumbnail.jpg"
     },
     "cover_image": {
       "id": 1605,
-      "original": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1605/Author-img-800-%286%29.jpg",
-      "thumbnail": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1605/conversions/Author-img-800-%286%29-thumbnail.jpg"
+      "original": "https://alorii-files.s3.us-east-2.amazonaws.com/1605/Author-img-800-%286%29.jpg",
+      "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/1605/conversions/Author-img-800-%286%29-thumbnail.jpg"
     },
     "slug": "jimmy-p-bullard",
     "language": "en",
@@ -121,13 +121,13 @@
     "is_approved": 1,
     "image": {
       "id": 1603,
-      "original": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1603/Author-img-800-%284%29.jpg",
-      "thumbnail": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1603/conversions/Author-img-800-%284%29-thumbnail.jpg"
+      "original": "https://alorii-files.s3.us-east-2.amazonaws.com/1603/Author-img-800-%284%29.jpg",
+      "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/1603/conversions/Author-img-800-%284%29-thumbnail.jpg"
     },
     "cover_image": {
       "id": 1603,
-      "original": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1603/Author-img-800-%284%29.jpg",
-      "thumbnail": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1603/conversions/Author-img-800-%284%29-thumbnail.jpg"
+      "original": "https://alorii-files.s3.us-east-2.amazonaws.com/1603/Author-img-800-%284%29.jpg",
+      "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/1603/conversions/Author-img-800-%284%29-thumbnail.jpg"
     },
     "slug": "kelton-benjamin",
     "language": "en",
@@ -150,13 +150,13 @@
     "is_approved": 1,
     "image": {
       "id": 1601,
-      "original": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1601/Author-img-800-%288%29.jpg",
-      "thumbnail": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1601/conversions/Author-img-800-%288%29-thumbnail.jpg"
+      "original": "https://alorii-files.s3.us-east-2.amazonaws.com/1601/Author-img-800-%288%29.jpg",
+      "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/1601/conversions/Author-img-800-%288%29-thumbnail.jpg"
     },
     "cover_image": {
       "id": 1601,
-      "original": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1601/Author-img-800-%288%29.jpg",
-      "thumbnail": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1601/conversions/Author-img-800-%288%29-thumbnail.jpg"
+      "original": "https://alorii-files.s3.us-east-2.amazonaws.com/1601/Author-img-800-%288%29.jpg",
+      "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/1601/conversions/Author-img-800-%288%29-thumbnail.jpg"
     },
     "slug": "sharone-c-stone",
     "language": "en",
@@ -179,13 +179,13 @@
     "is_approved": 1,
     "image": {
       "id": 1599,
-      "original": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1599/Author-img-800-%287%29.jpg",
-      "thumbnail": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1599/conversions/Author-img-800-%287%29-thumbnail.jpg"
+      "original": "https://alorii-files.s3.us-east-2.amazonaws.com/1599/Author-img-800-%287%29.jpg",
+      "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/1599/conversions/Author-img-800-%287%29-thumbnail.jpg"
     },
     "cover_image": {
       "id": 1599,
-      "original": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1599/Author-img-800-%287%29.jpg",
-      "thumbnail": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1599/conversions/Author-img-800-%287%29-thumbnail.jpg"
+      "original": "https://alorii-files.s3.us-east-2.amazonaws.com/1599/Author-img-800-%287%29.jpg",
+      "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/1599/conversions/Author-img-800-%287%29-thumbnail.jpg"
     },
     "slug": "jenifer-wickham",
     "language": "en",
@@ -208,13 +208,13 @@
     "is_approved": 1,
     "image": {
       "id": 1597,
-      "original": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1597/Author-img-800-%282%29.jpg",
-      "thumbnail": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1597/conversions/Author-img-800-%282%29-thumbnail.jpg"
+      "original": "https://alorii-files.s3.us-east-2.amazonaws.com/1597/Author-img-800-%282%29.jpg",
+      "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/1597/conversions/Author-img-800-%282%29-thumbnail.jpg"
     },
     "cover_image": {
       "id": 1597,
-      "original": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1597/Author-img-800-%282%29.jpg",
-      "thumbnail": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1597/conversions/Author-img-800-%282%29-thumbnail.jpg"
+      "original": "https://alorii-files.s3.us-east-2.amazonaws.com/1597/Author-img-800-%282%29.jpg",
+      "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/1597/conversions/Author-img-800-%282%29-thumbnail.jpg"
     },
     "slug": "kelly-white",
     "language": "en",
@@ -237,13 +237,13 @@
     "is_approved": 1,
     "image": {
       "id": 1595,
-      "original": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1595/Author-img-800-%289%29.jpg",
-      "thumbnail": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1595/conversions/Author-img-800-%289%29-thumbnail.jpg"
+      "original": "https://alorii-files.s3.us-east-2.amazonaws.com/1595/Author-img-800-%289%29.jpg",
+      "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/1595/conversions/Author-img-800-%289%29-thumbnail.jpg"
     },
     "cover_image": {
       "id": 1595,
-      "original": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1595/Author-img-800-%289%29.jpg",
-      "thumbnail": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1595/conversions/Author-img-800-%289%29-thumbnail.jpg"
+      "original": "https://alorii-files.s3.us-east-2.amazonaws.com/1595/Author-img-800-%289%29.jpg",
+      "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/1595/conversions/Author-img-800-%289%29-thumbnail.jpg"
     },
     "slug": "dorian-p-price",
     "language": "en",
@@ -266,13 +266,13 @@
     "is_approved": 1,
     "image": {
       "id": 1593,
-      "original": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1593/Author-img-800-%281%29.jpg",
-      "thumbnail": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1593/conversions/Author-img-800-%281%29-thumbnail.jpg"
+      "original": "https://alorii-files.s3.us-east-2.amazonaws.com/1593/Author-img-800-%281%29.jpg",
+      "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/1593/conversions/Author-img-800-%281%29-thumbnail.jpg"
     },
     "cover_image": {
       "id": 1593,
-      "original": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1593/Author-img-800-%281%29.jpg",
-      "thumbnail": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1593/conversions/Author-img-800-%281%29-thumbnail.jpg"
+      "original": "https://alorii-files.s3.us-east-2.amazonaws.com/1593/Author-img-800-%281%29.jpg",
+      "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/1593/conversions/Author-img-800-%281%29-thumbnail.jpg"
     },
     "slug": "jakob-dillon",
     "language": "en",
@@ -295,13 +295,13 @@
     "is_approved": 1,
     "image": {
       "id": 1591,
-      "original": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1591/Author-img-800-%283%29.jpg",
-      "thumbnail": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1591/conversions/Author-img-800-%283%29-thumbnail.jpg"
+      "original": "https://alorii-files.s3.us-east-2.amazonaws.com/1591/Author-img-800-%283%29.jpg",
+      "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/1591/conversions/Author-img-800-%283%29-thumbnail.jpg"
     },
     "cover_image": {
       "id": 1591,
-      "original": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1591/Author-img-800-%283%29.jpg",
-      "thumbnail": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1591/conversions/Author-img-800-%283%29-thumbnail.jpg"
+      "original": "https://alorii-files.s3.us-east-2.amazonaws.com/1591/Author-img-800-%283%29.jpg",
+      "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/1591/conversions/Author-img-800-%283%29-thumbnail.jpg"
     },
     "slug": "kaity-lerry",
     "language": "en",

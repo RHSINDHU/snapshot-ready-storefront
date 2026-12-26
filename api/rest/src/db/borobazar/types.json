@@ -12,28 +12,28 @@
     "promotional_sliders": [
       {
         "id": 902,
-        "original": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/902/offer-5.png",
-        "thumbnail": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/902/conversions/offer-5-thumbnail.jpg"
+        "original": "https://alorii-files.s3.us-east-2.amazonaws.com/902/offer-5.png",
+        "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/902/conversions/offer-5-thumbnail.jpg"
       },
       {
         "id": 903,
-        "original": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/903/offer-4.png",
-        "thumbnail": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/903/conversions/offer-4-thumbnail.jpg"
+        "original": "https://alorii-files.s3.us-east-2.amazonaws.com/903/offer-4.png",
+        "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/903/conversions/offer-4-thumbnail.jpg"
       },
       {
         "id": 904,
-        "original": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/904/offer-3.png",
-        "thumbnail": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/904/conversions/offer-3-thumbnail.jpg"
+        "original": "https://alorii-files.s3.us-east-2.amazonaws.com/904/offer-3.png",
+        "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/904/conversions/offer-3-thumbnail.jpg"
       },
       {
         "id": 905,
-        "original": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/905/offer-2.png",
-        "thumbnail": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/905/conversions/offer-2-thumbnail.jpg"
+        "original": "https://alorii-files.s3.us-east-2.amazonaws.com/905/offer-2.png",
+        "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/905/conversions/offer-2-thumbnail.jpg"
       },
       {
         "id": 906,
-        "original": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/906/offer-1.png",
-        "thumbnail": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/906/conversions/offer-1-thumbnail.jpg"
+        "original": "https://alorii-files.s3.us-east-2.amazonaws.com/906/offer-1.png",
+        "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/906/conversions/offer-1-thumbnail.jpg"
       }
     ],
     "created_at": "2021-03-08T07:18:25.000000Z",
@@ -46,8 +46,8 @@
         "description": "Get your healthy foods & snacks delivered at your doorsteps all day everyday",
         "image": {
           "id": 907,
-          "original": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/904/grocery.png",
-          "thumbnail": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/904/conversions/grocery-thumbnail.jpg"
+          "original": "https://alorii-files.s3.us-east-2.amazonaws.com/904/grocery.png",
+          "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/904/conversions/grocery-thumbnail.jpg"
         },
         "created_at": "2021-07-17T13:21:55.000000Z",
         "updated_at": "2021-07-17T13:21:55.000000Z"
@@ -75,8 +75,8 @@
         "description": "Get your favorite bakery items baked and delivered to your doorsteps at any time",
         "image": {
           "id": 908,
-          "original": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/905/bakery.jpg",
-          "thumbnail": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/905/conversions/bakery-thumbnail.jpg"
+          "original": "https://alorii-files.s3.us-east-2.amazonaws.com/905/bakery.jpg",
+          "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/905/conversions/bakery-thumbnail.jpg"
         },
         "created_at": "2021-07-17T13:22:34.000000Z",
         "updated_at": "2021-07-17T13:22:34.000000Z"
@@ -96,28 +96,28 @@
     "promotional_sliders": [
       {
         "id": 902,
-        "original": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/902/offer-5.png",
-        "thumbnail": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/902/conversions/offer-5-thumbnail.jpg"
+        "original": "https://alorii-files.s3.us-east-2.amazonaws.com/902/offer-5.png",
+        "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/902/conversions/offer-5-thumbnail.jpg"
       },
       {
         "id": 903,
-        "original": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/903/offer-4.png",
-        "thumbnail": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/903/conversions/offer-4-thumbnail.jpg"
+        "original": "https://alorii-files.s3.us-east-2.amazonaws.com/903/offer-4.png",
+        "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/903/conversions/offer-4-thumbnail.jpg"
       },
       {
         "id": 904,
-        "original": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/904/offer-3.png",
-        "thumbnail": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/904/conversions/offer-3-thumbnail.jpg"
+        "original": "https://alorii-files.s3.us-east-2.amazonaws.com/904/offer-3.png",
+        "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/904/conversions/offer-3-thumbnail.jpg"
       },
       {
         "id": 905,
-        "original": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/905/offer-2.png",
-        "thumbnail": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/905/conversions/offer-2-thumbnail.jpg"
+        "original": "https://alorii-files.s3.us-east-2.amazonaws.com/905/offer-2.png",
+        "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/905/conversions/offer-2-thumbnail.jpg"
       },
       {
         "id": 906,
-        "original": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/906/offer-1.png",
-        "thumbnail": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/906/conversions/offer-1-thumbnail.jpg"
+        "original": "https://alorii-files.s3.us-east-2.amazonaws.com/906/offer-1.png",
+        "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/906/conversions/offer-1-thumbnail.jpg"
       }
     ],
     "created_at": "2021-03-08T07:19:12.000000Z",
@@ -130,8 +130,8 @@
         "description": "Easiest and cheapest way to get your branded & imported makeups",
         "image": {
           "id": 909,
-          "original": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/906/makeup.png",
-          "thumbnail": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/906/conversions/makeup-thumbnail.jpg"
+          "original": "https://alorii-files.s3.us-east-2.amazonaws.com/906/makeup.png",
+          "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/906/conversions/makeup-thumbnail.jpg"
         },
         "created_at": "2021-07-17T13:23:05.000000Z",
         "updated_at": "2021-07-17T13:23:05.000000Z"
@@ -151,28 +151,28 @@
     "promotional_sliders": [
       {
         "id": 902,
-        "original": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/902/offer-5.png",
-        "thumbnail": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/902/conversions/offer-5-thumbnail.jpg"
+        "original": "https://alorii-files.s3.us-east-2.amazonaws.com/902/offer-5.png",
+        "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/902/conversions/offer-5-thumbnail.jpg"
       },
       {
         "id": 903,
-        "original": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/903/offer-4.png",
-        "thumbnail": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/903/conversions/offer-4-thumbnail.jpg"
+        "original": "https://alorii-files.s3.us-east-2.amazonaws.com/903/offer-4.png",
+        "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/903/conversions/offer-4-thumbnail.jpg"
       },
       {
         "id": 904,
-        "original": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/904/offer-3.png",
-        "thumbnail": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/904/conversions/offer-3-thumbnail.jpg"
+        "original": "https://alorii-files.s3.us-east-2.amazonaws.com/904/offer-3.png",
+        "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/904/conversions/offer-3-thumbnail.jpg"
       },
       {
         "id": 905,
-        "original": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/905/offer-2.png",
-        "thumbnail": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/905/conversions/offer-2-thumbnail.jpg"
+        "original": "https://alorii-files.s3.us-east-2.amazonaws.com/905/offer-2.png",
+        "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/905/conversions/offer-2-thumbnail.jpg"
       },
       {
         "id": 906,
-        "original": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/906/offer-1.png",
-        "thumbnail": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/906/conversions/offer-1-thumbnail.jpg"
+        "original": "https://alorii-files.s3.us-east-2.amazonaws.com/906/offer-1.png",
+        "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/906/conversions/offer-1-thumbnail.jpg"
       }
     ],
     "created_at": "2021-03-08T07:19:28.000000Z",
@@ -185,8 +185,8 @@
         "description": "Get your exclusive & branded bags delivered to you in no time",
         "image": {
           "id": 910,
-          "original": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/907/bags.png",
-          "thumbnail": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/907/conversions/bags-thumbnail.jpg"
+          "original": "https://alorii-files.s3.us-east-2.amazonaws.com/907/bags.png",
+          "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/907/conversions/bags-thumbnail.jpg"
         },
         "created_at": "2021-07-17T13:23:32.000000Z",
         "updated_at": "2021-07-17T13:23:32.000000Z"
@@ -206,28 +206,28 @@
     "promotional_sliders": [
       {
         "id": 902,
-        "original": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/902/offer-5.png",
-        "thumbnail": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/902/conversions/offer-5-thumbnail.jpg"
+        "original": "https://alorii-files.s3.us-east-2.amazonaws.com/902/offer-5.png",
+        "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/902/conversions/offer-5-thumbnail.jpg"
       },
       {
         "id": 903,
-        "original": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/903/offer-4.png",
-        "thumbnail": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/903/conversions/offer-4-thumbnail.jpg"
+        "original": "https://alorii-files.s3.us-east-2.amazonaws.com/903/offer-4.png",
+        "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/903/conversions/offer-4-thumbnail.jpg"
       },
       {
         "id": 904,
-        "original": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/904/offer-3.png",
-        "thumbnail": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/904/conversions/offer-3-thumbnail.jpg"
+        "original": "https://alorii-files.s3.us-east-2.amazonaws.com/904/offer-3.png",
+        "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/904/conversions/offer-3-thumbnail.jpg"
       },
       {
         "id": 905,
-        "original": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/905/offer-2.png",
-        "thumbnail": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/905/conversions/offer-2-thumbnail.jpg"
+        "original": "https://alorii-files.s3.us-east-2.amazonaws.com/905/offer-2.png",
+        "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/905/conversions/offer-2-thumbnail.jpg"
       },
       {
         "id": 906,
-        "original": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/906/offer-1.png",
-        "thumbnail": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/906/conversions/offer-1-thumbnail.jpg"
+        "original": "https://alorii-files.s3.us-east-2.amazonaws.com/906/offer-1.png",
+        "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/906/conversions/offer-1-thumbnail.jpg"
       }
     ],
     "created_at": "2021-03-08T07:19:38.000000Z",
@@ -240,8 +240,8 @@
         "description": "Ready to wear dresses tailored for you online. Hurry up while stock lasts.",
         "image": {
           "id": 911,
-          "original": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/908/cloths.png",
-          "thumbnail": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/908/conversions/cloths-thumbnail.jpg"
+          "original": "https://alorii-files.s3.us-east-2.amazonaws.com/908/cloths.png",
+          "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/908/conversions/cloths-thumbnail.jpg"
         },
         "created_at": "2021-07-17T13:24:28.000000Z",
         "updated_at": "2021-07-17T13:24:28.000000Z"
@@ -261,28 +261,28 @@
     "promotional_sliders": [
       {
         "id": 902,
-        "original": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/902/offer-5.png",
-        "thumbnail": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/902/conversions/offer-5-thumbnail.jpg"
+        "original": "https://alorii-files.s3.us-east-2.amazonaws.com/902/offer-5.png",
+        "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/902/conversions/offer-5-thumbnail.jpg"
       },
       {
         "id": 903,
-        "original": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/903/offer-4.png",
-        "thumbnail": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/903/conversions/offer-4-thumbnail.jpg"
+        "original": "https://alorii-files.s3.us-east-2.amazonaws.com/903/offer-4.png",
+        "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/903/conversions/offer-4-thumbnail.jpg"
       },
       {
         "id": 904,
-        "original": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/904/offer-3.png",
-        "thumbnail": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/904/conversions/offer-3-thumbnail.jpg"
+        "original": "https://alorii-files.s3.us-east-2.amazonaws.com/904/offer-3.png",
+        "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/904/conversions/offer-3-thumbnail.jpg"
       },
       {
         "id": 905,
-        "original": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/905/offer-2.png",
-        "thumbnail": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/905/conversions/offer-2-thumbnail.jpg"
+        "original": "https://alorii-files.s3.us-east-2.amazonaws.com/905/offer-2.png",
+        "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/905/conversions/offer-2-thumbnail.jpg"
       },
       {
         "id": 906,
-        "original": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/906/offer-1.png",
-        "thumbnail": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/906/conversions/offer-1-thumbnail.jpg"
+        "original": "https://alorii-files.s3.us-east-2.amazonaws.com/906/offer-1.png",
+        "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/906/conversions/offer-1-thumbnail.jpg"
       }
     ],
     "created_at": "2021-03-08T07:19:49.000000Z",
@@ -295,8 +295,8 @@
         "description": "Make your house a home with our wide collection of beautiful furniture",
         "image": {
           "id": 922,
-          "original": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/922/furniture-banner-1.jpg",
-          "thumbnail": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/922/conversions/furniture-banner-1-thumbnail.jpg"
+          "original": "https://alorii-files.s3.us-east-2.amazonaws.com/922/furniture-banner-1.jpg",
+          "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/922/conversions/furniture-banner-1-thumbnail.jpg"
         },
         "created_at": "2021-08-18T18:45:54.000000Z",
         "updated_at": "2021-08-18T18:45:54.000000Z"
@@ -308,8 +308,8 @@
         "description": null,
         "image": {
           "id": 923,
-          "original": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/923/furniture-banner-2.jpg",
-          "thumbnail": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/923/conversions/furniture-banner-2-thumbnail.jpg"
+          "original": "https://alorii-files.s3.us-east-2.amazonaws.com/923/furniture-banner-2.jpg",
+          "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/923/conversions/furniture-banner-2-thumbnail.jpg"
         },
         "created_at": "2021-08-18T18:45:54.000000Z",
         "updated_at": "2021-08-18T18:45:54.000000Z"

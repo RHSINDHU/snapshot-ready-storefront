@@ -10,7 +10,7 @@
     "file": {
       "id": 76,
       "attachment_id": 1573,
-      "url": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1573/DOCUMENTATION.pdf",
+      "url": "https://alorii-files.s3.us-east-2.amazonaws.com/1573/DOCUMENTATION.pdf",
       "fileable_type": "Marvel\\Database\\Models\\Variation",
       "fileable_id": 333,
       "created_at": "2021-12-18T13:58:54.000000Z",
@@ -52,7 +52,7 @@
     "file": {
       "id": 2,
       "attachment_id": 1437,
-      "url": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1437/DOCUMENTATION.pdf",
+      "url": "https://alorii-files.s3.us-east-2.amazonaws.com/1437/DOCUMENTATION.pdf",
       "fileable_type": "Marvel\\Database\\Models\\Product",
       "fileable_id": 888,
       "created_at": "2021-12-09T07:38:05.000000Z",
@@ -81,8 +81,8 @@
         "length": null,
         "image": {
           "id": 1672,
-          "original": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1672/Children-Literature-2.jpg",
-          "thumbnail": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1672/conversions/Children-Literature-2-thumbnail.jpg"
+          "original": "https://alorii-files.s3.us-east-2.amazonaws.com/1672/Children-Literature-2.jpg",
+          "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/1672/conversions/Children-Literature-2-thumbnail.jpg"
         },
         "video": null,
         "gallery": [],
@@ -109,7 +109,7 @@
     "file": {
       "id": 56,
       "attachment_id": 1539,
-      "url": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1539/DOCUMENTATION.pdf",
+      "url": "https://alorii-files.s3.us-east-2.amazonaws.com/1539/DOCUMENTATION.pdf",
       "fileable_type": "Marvel\\Database\\Models\\Product",
       "fileable_id": 938,
       "created_at": "2021-12-12T17:42:13.000000Z",
@@ -138,8 +138,8 @@
         "length": null,
         "image": {
           "id": 1622,
-          "original": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1622/science-fiction.jpg",
-          "thumbnail": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1622/conversions/science-fiction-thumbnail.jpg"
+          "original": "https://alorii-files.s3.us-east-2.amazonaws.com/1622/science-fiction.jpg",
+          "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/1622/conversions/science-fiction-thumbnail.jpg"
         },
         "video": null,
         "gallery": [],
@@ -166,7 +166,7 @@
     "file": {
       "id": 42,
       "attachment_id": 1512,
-      "url": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1512/DOCUMENTATION.pdf",
+      "url": "https://alorii-files.s3.us-east-2.amazonaws.com/1512/DOCUMENTATION.pdf",
       "fileable_type": "Marvel\\Database\\Models\\Product",
       "fileable_id": 924,
       "created_at": "2021-12-12T17:10:16.000000Z",
@@ -195,8 +195,8 @@
         "length": null,
         "image": {
           "id": 1636,
-          "original": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1636/Romantic-Books-7.jpg",
-          "thumbnail": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1636/conversions/Romantic-Books-7-thumbnail.jpg"
+          "original": "https://alorii-files.s3.us-east-2.amazonaws.com/1636/Romantic-Books-7.jpg",
+          "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/1636/conversions/Romantic-Books-7-thumbnail.jpg"
         },
         "video": null,
         "gallery": [],
@@ -223,7 +223,7 @@
     "file": {
       "id": 42,
       "attachment_id": 1512,
-      "url": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1512/DOCUMENTATION.pdf",
+      "url": "https://alorii-files.s3.us-east-2.amazonaws.com/1512/DOCUMENTATION.pdf",
       "fileable_type": "Marvel\\Database\\Models\\Product",
       "fileable_id": 924,
       "created_at": "2021-12-12T17:10:16.000000Z",
@@ -252,8 +252,8 @@
         "length": null,
         "image": {
           "id": 1636,
-          "original": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1636/Romantic-Books-7.jpg",
-          "thumbnail": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1636/conversions/Romantic-Books-7-thumbnail.jpg"
+          "original": "https://alorii-files.s3.us-east-2.amazonaws.com/1636/Romantic-Books-7.jpg",
+          "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/1636/conversions/Romantic-Books-7-thumbnail.jpg"
         },
         "video": null,
         "gallery": [],
@@ -280,7 +280,7 @@
     "file": {
       "id": 23,
       "attachment_id": 1473,
-      "url": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1473/DOCUMENTATION.pdf",
+      "url": "https://alorii-files.s3.us-east-2.amazonaws.com/1473/DOCUMENTATION.pdf",
       "fileable_type": "Marvel\\Database\\Models\\Product",
       "fileable_id": 905,
       "created_at": "2021-12-11T17:31:54.000000Z",
@@ -309,8 +309,8 @@
         "length": null,
         "image": {
           "id": 1655,
-          "original": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1655/Horror-Books.jpg",
-          "thumbnail": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1655/conversions/Horror-Books-thumbnail.jpg"
+          "original": "https://alorii-files.s3.us-east-2.amazonaws.com/1655/Horror-Books.jpg",
+          "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/1655/conversions/Horror-Books-thumbnail.jpg"
         },
         "video": null,
         "gallery": [],
@@ -337,7 +337,7 @@
     "file": {
       "id": 62,
       "attachment_id": 1551,
-      "url": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1551/DOCUMENTATION.pdf",
+      "url": "https://alorii-files.s3.us-east-2.amazonaws.com/1551/DOCUMENTATION.pdf",
       "fileable_type": "Marvel\\Database\\Models\\Product",
       "fileable_id": 944,
       "created_at": "2021-12-12T18:20:56.000000Z",
@@ -366,8 +366,8 @@
         "length": null,
         "image": {
           "id": 1615,
-          "original": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1615/Thriller-1.jpg",
-          "thumbnail": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1615/conversions/Thriller-1-thumbnail.jpg"
+          "original": "https://alorii-files.s3.us-east-2.amazonaws.com/1615/Thriller-1.jpg",
+          "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/1615/conversions/Thriller-1-thumbnail.jpg"
         },
         "video": null,
         "gallery": [],
@@ -394,7 +394,7 @@
     "file": {
       "id": 2,
       "attachment_id": 1437,
-      "url": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1437/DOCUMENTATION.pdf",
+      "url": "https://alorii-files.s3.us-east-2.amazonaws.com/1437/DOCUMENTATION.pdf",
       "fileable_type": "Marvel\\Database\\Models\\Product",
       "fileable_id": 888,
       "created_at": "2021-12-09T07:38:05.000000Z",
@@ -423,8 +423,8 @@
         "length": null,
         "image": {
           "id": 1672,
-          "original": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1672/Children-Literature-2.jpg",
-          "thumbnail": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1672/conversions/Children-Literature-2-thumbnail.jpg"
+          "original": "https://alorii-files.s3.us-east-2.amazonaws.com/1672/Children-Literature-2.jpg",
+          "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/1672/conversions/Children-Literature-2-thumbnail.jpg"
         },
         "video": null,
         "gallery": [],
@@ -451,7 +451,7 @@
     "file": {
       "id": 42,
       "attachment_id": 1512,
-      "url": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1512/DOCUMENTATION.pdf",
+      "url": "https://alorii-files.s3.us-east-2.amazonaws.com/1512/DOCUMENTATION.pdf",
       "fileable_type": "Marvel\\Database\\Models\\Product",
       "fileable_id": 924,
       "created_at": "2021-12-12T17:10:16.000000Z",
@@ -480,8 +480,8 @@
         "length": null,
         "image": {
           "id": 1636,
-          "original": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1636/Romantic-Books-7.jpg",
-          "thumbnail": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1636/conversions/Romantic-Books-7-thumbnail.jpg"
+          "original": "https://alorii-files.s3.us-east-2.amazonaws.com/1636/Romantic-Books-7.jpg",
+          "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/1636/conversions/Romantic-Books-7-thumbnail.jpg"
         },
         "video": null,
         "gallery": [],
@@ -508,7 +508,7 @@
     "file": {
       "id": 42,
       "attachment_id": 1512,
-      "url": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1512/DOCUMENTATION.pdf",
+      "url": "https://alorii-files.s3.us-east-2.amazonaws.com/1512/DOCUMENTATION.pdf",
       "fileable_type": "Marvel\\Database\\Models\\Product",
       "fileable_id": 924,
       "created_at": "2021-12-12T17:10:16.000000Z",
@@ -537,8 +537,8 @@
         "length": null,
         "image": {
           "id": 1636,
-          "original": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1636/Romantic-Books-7.jpg",
-          "thumbnail": "https://pickbazarlaravel.s3.ap-southeast-1.amazonaws.com/1636/conversions/Romantic-Books-7-thumbnail.jpg"
+          "original": "https://alorii-files.s3.us-east-2.amazonaws.com/1636/Romantic-Books-7.jpg",
+          "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/1636/conversions/Romantic-Books-7-thumbnail.jpg"
         },
         "video": null,
         "gallery": [],
