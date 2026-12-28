@@ -192,7 +192,9 @@ export const useApproveVendorFlashSaleRequestMutation = () => {
     },
     // Always refetch after error or success:
     onSettled: () => {
-      queryClient.invalidateQueries(API_ENDPOINTS.FLASH_SALE);
+      queryClient.invalidateQueries(
+        API_ENDPOINTS.REQUEST_LISTS_FOR_FLASH_SALE,
+      );
     },
   });
 };
@@ -208,7 +210,9 @@ export const useDisApproveVendorFlashSaleRequestMutation = () => {
     },
     // Always refetch after error or success:
     onSettled: () => {
-      queryClient.invalidateQueries(API_ENDPOINTS.FLASH_SALE);
+      queryClient.invalidateQueries(
+        API_ENDPOINTS.REQUEST_LISTS_FOR_FLASH_SALE,
+      );
     },
   });
 };

@@ -199,7 +199,9 @@ export class UsersService {
     if (!limit) limit = 30;
     const startIndex = (page - 1) * limit;
     const endIndex = page * limit;
-    let data: User[] = [];
+    let data: User[] = this.users.filter((user) =>
+      user.permissions?.some((permission) => permission.name === 'staff'),
+    );
 
     if (text?.replace(/%/g, '')) {
       data = fuse.search(text)?.map(({ item }) => item);
@@ -223,7 +225,9 @@ export class UsersService {
     if (!limit) limit = 30;
     const startIndex = (page - 1) * limit;
     const endIndex = page * limit;
-    let data: User[] = [];
+    let data: User[] = this.users.filter((user) =>
+      user.permissions?.some((permission) => permission.name === 'staff'),
+    );
 
     if (text?.replace(/%/g, '')) {
       data = fuse.search(text)?.map(({ item }) => item);

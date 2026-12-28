@@ -1,11 +1,29 @@
 [
   {
     "id": 1,
-    "name": "Global",
-    "amount": 50,
+    "name": "Standard Delivery (3–5 days)",
+    "amount": 5,
     "is_global": true,
     "type": "fixed",
-    "created_at": "2021-03-25T13:27:49.000000Z",
-    "updated_at": "2021-03-25T13:27:49.000000Z"
+    "created_at": "2026-01-01T00:00:00.000000Z",
+    "updated_at": "2026-01-01T00:00:00.000000Z"
+  },
+  {
+    "id": 2,
+    "name": "Express Delivery (1–2 days)",
+    "amount": 12,
+    "is_global": true,
+    "type": "fixed",
+    "created_at": "2026-01-01T00:00:00.000000Z",
+    "updated_at": "2026-01-01T00:00:00.000000Z"
+  },
+  {
+    "id": 3,
+    "name": "Priority / Next Day",
+    "amount": 25,
+    "is_global": true,
+    "type": "fixed",
+    "created_at": "2026-01-01T00:00:00.000000Z",
+    "updated_at": "2026-01-01T00:00:00.000000Z"
   }
 ]

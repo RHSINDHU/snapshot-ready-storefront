@@ -27,9 +27,9 @@ export class TypesService implements OnModuleInit {
     if (count === 0) {
       const logger = new Logger(TypesService.name);
       const defaultType = this.typeRepo.create({
-        name: 'Grocery',
-        slug: 'grocery',
-        icon: 'GroceriesIcon',
+        name: 'Jewellery',
+        slug: 'jewellery',
+        icon: 'Jewellery',
         language: 'en',
         translated_languages: ['en'] as any,
         promotional_sliders: [],
@@ -40,7 +40,7 @@ export class TypesService implements OnModuleInit {
         },
       } as any);
       await this.typeRepo.save(defaultType);
-      logger.log('Seeded default Type: grocery');
+      logger.log('Seeded default Type: jewellery');
     }
   }
 

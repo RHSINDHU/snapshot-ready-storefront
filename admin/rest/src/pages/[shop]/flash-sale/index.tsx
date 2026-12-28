@@ -79,6 +79,21 @@ export default function VendorFlashSalePage() {
 
         <div className="flex w-full flex-col items-center space-y-4 ms-auto md:flex-row md:space-y-0 xl:w-2/4">
           <Search onSearch={handleSearch} />
+
+          {locale === Config.defaultLanguage &&
+            hasAccess(adminOnly, permissions) && (
+              <LinkButton
+                href={Routes.flashSale.create}
+                className="h-12 w-full md:w-auto md:ms-6"
+              >
+                <span className="hidden xl:block">
+                  + {t('text-non-translated-title')} {t('text-campaign')}
+                </span>
+                <span className="xl:hidden">
+                  + {t('form:button-label-add')}
+                </span>
+              </LinkButton>
+            )}
         </div>
       </Card>
 

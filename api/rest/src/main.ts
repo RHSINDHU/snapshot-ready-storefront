@@ -6,6 +6,7 @@ import { join } from 'path';
 import { AppModule } from './app.module';
 import { seedPermissions } from './seeders/permission.seeder';
 import { seedSuperAdmin } from './seeders/superadmin.seeder';
+import { seedAloriiCatalog } from './seeders/alorii-catalog.seeder';
 import { DataSource } from 'typeorm';
 
 async function bootstrap() {
@@ -40,6 +41,7 @@ async function bootstrap() {
   console.log('🌱 Running database seeders...');
   await seedPermissions(dataSource);
   await seedSuperAdmin(dataSource);
+  await seedAloriiCatalog(dataSource);
   console.log('🌱 Database seeding completed');
 
   const PORT = process.env.PORT || 5000;

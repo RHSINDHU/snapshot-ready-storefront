@@ -1,11 +1,11 @@
 {
-  "totalRevenue": 1818.8,
+  "totalRevenue": 1695.48,
   "totalRefunds": 0,
-  "totalShops": 14,
-  "totalVendors": 11,
+  "totalShops": 1,
+  "totalVendors": 1,
   "todaysRevenue": 0,
-  "totalOrders": 14,
-  "newCustomers": 10,
+  "totalOrders": 12,
+  "newCustomers": 5,
   "todayTotalOrderByStatus": {
     "pending": 0,
     "processing": 0,
@@ -28,8 +28,8 @@
   },
   "monthlyTotalOrderByStatus": {
     "pending": 0,
-    "processing": 4,
-    "complete": 9,
+    "processing": 3,
+    "complete": 6,
     "cancelled": 0,
     "refunded": 0,
     "failed": 0,
@@ -38,8 +38,8 @@
   },
   "yearlyTotalOrderByStatus": {
     "pending": 1,
-    "processing": 4,
-    "complete": 14,
+    "processing": 3,
+    "complete": 8,
     "cancelled": 0,
     "refunded": 0,
     "failed": 0,
@@ -48,35 +48,35 @@
   },
   "totalYearSaleByMonth": [
     {
-      "total": 4,
+      "total": 1,
       "month": "January"
     },
     {
-      "total": 5,
+      "total": 1,
       "month": "February"
     },
     {
-      "total": 7,
+      "total": 2,
       "month": "March"
     },
     {
-      "total": 5,
+      "total": 1,
       "month": "April"
     },
     {
-      "total": 7,
+      "total": 1,
       "month": "May"
     },
     {
-      "total": 9,
+      "total": 2,
       "month": "June"
     },
     {
-      "total": 8,
+      "total": 1,
       "month": "July"
     },
     {
-      "total": 9,
+      "total": 1,
       "month": "August"
     },
     {
@@ -84,11 +84,11 @@
       "month": "September"
     },
     {
-      "total": 0,
+      "total": 1,
       "month": "October"
     },
     {
-      "total": 0,
+      "total": 1,
       "month": "November"
     },
     {

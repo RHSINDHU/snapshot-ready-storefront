@@ -7,12 +7,10 @@ import StoreNoticeBar from '@/components/layouts/topbar/store-notice-bar';
 import VisitStore from '@/components/layouts/topbar/visit-store';
 import Alert from '@/components/ui/alert';
 import CountdownTimer from '@/components/ui/countdown-timer';
-import LinkButton from '@/components/ui/link-button';
 import Loader from '@/components/ui/loader/loader';
 import Logo from '@/components/ui/logo';
 import { useModalAction } from '@/components/ui/modal/modal.context';
 import { Config } from '@/config';
-import { Routes } from '@/config/routes';
 import { useUI } from '@/contexts/ui.context';
 import { useSettingsQuery } from '@/data/settings';
 import { useShopQuery } from '@/data/shop';
@@ -254,16 +252,6 @@ const Navbar = () => {
           <div className="flex shrink-0 grow-0 basis-auto items-center">
             {hasAccess(adminAndOwnerOnly, permissions) && (
               <>
-                <div className="hidden border-gray-200/80 px-6 py-5 border-e 2xl:block">
-                  <LinkButton
-                    href={Routes.shop.create}
-                    size="small"
-                    className="px-3.5"
-                  >
-                    {t('common:text-create-shop')}
-                  </LinkButton>
-                </div>
-
                 <div className="hidden px-6 py-5 2xl:block">
                   <VisitStore />
                 </div>

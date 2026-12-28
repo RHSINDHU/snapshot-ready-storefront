@@ -1,0 +1,46 @@
+[
+  {
+    "id": 1,
+    "title": "Spring Edit — Azure Bloom Earrings & Teardrop Necklace",
+    "flash_sale_id": 1,
+    "note": "Requesting enrolment for our two best-selling styles — the Azure Bloom Drop Earrings and the Gold-Tone Teardrop Charm Necklace — in the Spring Edit campaign.",
+    "request_status": false,
+    "requested_product_ids": [1, 2],
+    "created_at": "2026-02-12T09:30:00.000000Z",
+    "updated_at": "2026-02-12T09:30:00.000000Z",
+    "deleted_at": null,
+    "flash_sale": {
+      "id": 1,
+      "title": "Spring Edit — 30% Off",
+      "slug": "spring-edit-30-off",
+      "description": "A seasonal edit of our most-loved pieces, reduced for a limited time. Gold-tone earrings, rings and necklaces at 30% off while stock lasts.",
+      "start_date": "2026-03-01 00:00:00",
+      "end_date": "2026-03-31 23:59:59",
+      "sale_status": true,
+      "type": "percentage",
+      "rate": "30"
+    }
+  },
+  {
+    "id": 2,
+    "title": "Spring Edit — Cat-Eye Pendant & Solène Ring",
+    "flash_sale_id": 1,
+    "note": "Adding the Round Cat-Eye Pendant Necklace and the Solène Twist Ring to the Spring Edit line-up.",
+    "request_status": true,
+    "requested_product_ids": [3, 4],
+    "created_at": "2026-02-14T14:05:00.000000Z",
+    "updated_at": "2026-02-15T10:20:00.000000Z",
+    "deleted_at": null,
+    "flash_sale": {
+      "id": 1,
+      "title": "Spring Edit — 30% Off",
+      "slug": "spring-edit-30-off",
+      "description": "A seasonal edit of our most-loved pieces, reduced for a limited time. Gold-tone earrings, rings and necklaces at 30% off while stock lasts.",
+      "start_date": "2026-03-01 00:00:00",
+      "end_date": "2026-03-31 23:59:59",
+      "sale_status": true,
+      "type": "percentage",
+      "rate": "30"
+    }
+  }
+]

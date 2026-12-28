@@ -14,10 +14,10 @@
         "button2Name": "Visit Help Center",
         "button2Link": "https://alorii.redq.io/help",
         "image": {
-          "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/2465/conversions/hero-thumbnail.jpg",
-          "original": "https://alorii-files.s3.us-east-2.amazonaws.com/2465/hero.png",
+          "thumbnail": "/images/jewellery-detail.jpg",
+          "original": "/images/jewellery-detail.jpg",
           "id": 2468,
-          "file_name": "hero.png"
+          "file_name": "jewellery-detail.jpg"
         }
       },
       "sellingStepsTitle": "Start Selling In 4 Simple Steps",
@@ -27,40 +27,40 @@
           "title": "Signup for free",
           "description": "Discover all the necessary steps to successfully create your account here.",
           "image": {
-            "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/2455/conversions/Illustration-thumbnail.jpg",
-            "original": "https://alorii-files.s3.us-east-2.amazonaws.com/2455/Illustration.png",
+            "thumbnail": "/images/aurelia-hoops.jpg",
+            "original": "/images/aurelia-hoops.jpg",
             "id": 2458,
-            "file_name": "Illustration.png"
+            "file_name": "aurelia-hoops.jpg"
           }
         },
         {
           "title": "Sell Product",
           "description": "Unlock profitable opportunities and begin selling your products today.",
           "image": {
-            "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/2456/conversions/Illustration-%281%29-thumbnail.jpg",
-            "original": "https://alorii-files.s3.us-east-2.amazonaws.com/2456/Illustration-%281%29.png",
+            "thumbnail": "/images/celeste-pendant.jpg",
+            "original": "/images/celeste-pendant.jpg",
             "id": 2459,
-            "file_name": "Illustration-%281%29.png"
+            "file_name": "celeste-pendant.jpg"
           }
         },
         {
           "title": "Earn Money",
           "description": "Monetize your potential and start earning today.",
           "image": {
-            "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/2457/conversions/Illustration-%282%29-thumbnail.jpg",
-            "original": "https://alorii-files.s3.us-east-2.amazonaws.com/2457/Illustration-%282%29.png",
+            "thumbnail": "/images/solene-ring.jpg",
+            "original": "/images/solene-ring.jpg",
             "id": 2460,
-            "file_name": "Illustration-%282%29.png"
+            "file_name": "solene-ring.jpg"
           }
         },
         {
           "title": "Grow Business",
           "description": "Elevate your enterprise and empower your business growth with us.",
           "image": {
-            "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/2458/conversions/Illustration-%283%29-thumbnail.jpg",
-            "original": "https://alorii-files.s3.us-east-2.amazonaws.com/2458/Illustration-%283%29.png",
+            "thumbnail": "/images/isolde-bracelet.jpg",
+            "original": "/images/isolde-bracelet.jpg",
             "id": 2461,
-            "file_name": "Illustration-%283%29.png"
+            "file_name": "isolde-bracelet.jpg"
           }
         }
       ],
@@ -123,10 +123,10 @@
         "button2Name": "Documentation",
         "button2Link": "https://alorii-doc.vercel.app/",
         "image": {
-          "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/2466/conversions/mockup-thumbnail.jpg",
-          "original": "https://alorii-files.s3.us-east-2.amazonaws.com/2466/mockup.png",
+          "thumbnail": "/images/alorii-story.jpg",
+          "original": "/images/alorii-story.jpg",
           "id": 2469,
-          "file_name": "mockup.png"
+          "file_name": "alorii-story.jpg"
         }
       },
       "guidelineTitle": "Guideline for the seller",
@@ -191,7 +191,7 @@
       ],
       "contact": {
         "title": "Do you have question? Our experts are here to answer your questions",
-        "description": "Our team of experts is readily available to address any inquiries you may have. Whether it's about our products, services, or anything else, feel free to ask\u2014we're here to help!"
+        "description": "Our team of experts is readily available to address any inquiries you may have. Whether it's about our products, services, or anything else, feel free to ask—we're here to help!"
       },
       "sellerOpportunity": {
         "title": "Unlock the universe of Seller Opportunity",
@@ -201,10 +201,10 @@
         "button2Name": "Documentation",
         "button2Link": "https://alorii-admin.redq.io/",
         "image": {
-          "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/2467/conversions/app-thumbnail.jpg",
-          "original": "https://alorii-files.s3.us-east-2.amazonaws.com/2467/app.png",
+          "thumbnail": "/images/jewellery-detail.jpg",
+          "original": "/images/jewellery-detail.jpg",
           "id": 2470,
-          "file_name": "app.png"
+          "file_name": "jewellery-detail.jpg"
         }
       },
       "userStories": [
@@ -213,10 +213,10 @@
           "description": "I've never seen a platform as easy to use, as easy to onboard new users, as easy to scale, and as easy to customize to your own workflow, process, team, clientele, and changing environment.",
           "link": "https://vimeo.com/356872441",
           "thumbnail": {
-            "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/2469/conversions/image-312-%281%29-thumbnail.jpg",
-            "original": "https://alorii-files.s3.us-east-2.amazonaws.com/2469/image-312-%281%29.png",
+            "thumbnail": "/images/aurelia-hoops.jpg",
+            "original": "/images/aurelia-hoops.jpg",
             "id": 2472,
-            "file_name": "image-312-%281%29.png"
+            "file_name": "aurelia-hoops.jpg"
           }
         }
       ]
@@ -235,10 +235,10 @@
       "max_balance": "3000",
       "commission": 15,
       "image": {
-        "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/2459/conversions/Frame-thumbnail.jpg",
-        "original": "https://alorii-files.s3.us-east-2.amazonaws.com/2459/Frame.png",
+        "thumbnail": "/images/celeste-pendant.jpg",
+        "original": "/images/celeste-pendant.jpg",
         "id": 2462,
-        "file_name": "Frame.png"
+        "file_name": "celeste-pendant.jpg"
       },
       "language": "en",
       "created_at": "2024-06-11T18:52:37.000000Z",
@@ -253,10 +253,10 @@
       "max_balance": "1000",
       "commission": 20,
       "image": {
-        "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/2464/conversions/Frame-thumbnail.jpg",
-        "original": "https://alorii-files.s3.us-east-2.amazonaws.com/2464/Frame.png",
+        "thumbnail": "/images/solene-ring.jpg",
+        "original": "/images/solene-ring.jpg",
         "id": 2467,
-        "file_name": "Frame.png"
+        "file_name": "solene-ring.jpg"
       },
       "language": "en",
       "created_at": "2024-06-12T10:58:09.000000Z",

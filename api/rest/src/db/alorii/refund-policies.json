@@ -1,13 +1,15 @@
 [
   {
     "id": 1,
-    "title": "Vendor Return Policy",
-    "slug": "vendor-return-policy",
+    "title": "ALORII Return Policy",
+    "slug": "alorii-return-policy",
     "target": "vendor",
     "status": "approved",
-    "description": "Our vendor return policy ensures that you can return products within 30 days of purchase if they are damaged or not as described.",
+    "description": "Jewellery can be returned within 30 days of purchase provided it is unworn and in its original ALORII pouch.",
     "language": "en",
-    "translated_languages": ["en"]
+    "translated_languages": [
+      "en"
+    ]
   },
   {
     "id": 2,
@@ -15,38 +17,22 @@
     "slug": "customer-return-policy",
     "target": "customer",
     "status": "approved",
-    "description": "Our customer return policy allows you to return products within 14 days of purchase for a full refund, no questions asked.",
+    "description": "Customers may return any unworn piece within 14 days for a full refund, no questions asked.",
     "language": "en",
-    "translated_languages": ["en"]
+    "translated_languages": [
+      "en"
+    ]
   },
   {
     "id": 3,
-    "title": "Electronics Return Policy",
-    "slug": "electronics-return-policy",
+    "title": "Pierced Earrings Policy",
+    "slug": "pierced-earrings-policy",
     "target": "customer",
     "status": "approved",
-    "description": "For electronics, our return policy extends to 60 days. We stand by the quality of our electronic products.",
+    "description": "For hygiene reasons, pierced earrings can only be returned if they are faulty or faulty on arrival.",
     "language": "en",
-    "translated_languages": ["en"]
-  },
-  {
-    "id": 4,
-    "title": "Furniture Return Policy",
-    "slug": "furniture-return-policy",
-    "target": "customer",
-    "status": "approved",
-    "description": "Our furniture return policy allows you to return furniture within 7 days if it doesn't meet your expectations. Customer satisfaction is our priority.",
-    "language": "en",
-    "translated_languages": ["en"]
-  },
-  {
-    "id": 5,
-    "title": "Custom Orders Policy",
-    "slug": "custom-orders-policy",
-    "target": "customer",
-    "status": "approved",
-    "description": "Please note that custom orders are not eligible for returns or refunds. We craft custom items to your specifications.",
-    "language": "en",
-    "translated_languages": ["en"]
+    "translated_languages": [
+      "en"
+    ]
   }
 ]

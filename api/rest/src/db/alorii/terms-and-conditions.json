@@ -1,112 +1,106 @@
 [
   {
-    "id": 8,
-    "title": "Disclaimers and Limitation of Liability",
-    "slug": "disclaimers-and-limitation-of-liability",
-    "description": "The Website is provided \"as is\" and \"as available\" without any warranties, either expressed or implied. ALORII shall not be liable for any direct, indirect, incidental, special, consequential, or punitive damages resulting from the use or inability to use the Website.",
+    "id": 100,
+    "title": "Welcome to ALORII",
+    "slug": "welcome-to-alorii",
+    "description": "These terms govern your use of the ALORII website and your purchase of jewellery from us. By placing an order you agree to these terms.",
     "type": "global",
     "issued_by": "Super Admin",
     "is_approved": 1,
     "language": "en",
-    "translated_languages": ["en"]
+    "translated_languages": [
+      "en"
+    ]
   },
   {
-    "id": 9,
+    "id": 99,
+    "title": "Orders and Pricing",
+    "slug": "orders-and-pricing",
+    "description": "All prices are shown in USD and include any applicable duties unless stated otherwise. We reserve the right to cancel an order if a pricing error occurs.",
+    "type": "global",
+    "issued_by": "Super Admin",
+    "is_approved": 1,
+    "language": "en",
+    "translated_languages": [
+      "en"
+    ]
+  },
+  {
+    "id": 98,
+    "title": "Shipping and Delivery",
+    "slug": "shipping-and-delivery",
+    "description": "Orders are dispatched within 1–2 business days. Delivery timescales are estimates and not guaranteed.",
+    "type": "global",
+    "issued_by": "Super Admin",
+    "is_approved": 1,
+    "language": "en",
+    "translated_languages": [
+      "en"
+    ]
+  },
+  {
+    "id": 97,
+    "title": "Returns and Refunds",
+    "slug": "returns-and-refunds",
+    "description": "Unworn pieces may be returned within 30 days. Pierced earrings can only be returned if faulty, for hygiene reasons.",
+    "type": "global",
+    "issued_by": "Super Admin",
+    "is_approved": 1,
+    "language": "en",
+    "translated_languages": [
+      "en"
+    ]
+  },
+  {
+    "id": 96,
+    "title": "Product Descriptions",
+    "slug": "product-descriptions",
+    "description": "We describe our jewellery as accurately as possible. Slight variations in tone and finish are a natural part of hand-finished pieces.",
+    "type": "global",
+    "issued_by": "Super Admin",
+    "is_approved": 1,
+    "language": "en",
+    "translated_languages": [
+      "en"
+    ]
+  },
+  {
+    "id": 95,
     "title": "Intellectual Property",
     "slug": "intellectual-property",
-    "description": "The Website and its original content, features, and functionality are owned by [Your Company] and are protected by international copyright, trademark, and other intellectual property laws.",
+    "description": "All content, imagery and designs on this website are owned by ALORII and protected by copyright and trademark law.",
     "type": "global",
     "issued_by": "Super Admin",
     "is_approved": 1,
     "language": "en",
-    "translated_languages": ["en"]
+    "translated_languages": [
+      "en"
+    ]
   },
   {
-    "id": 10,
+    "id": 94,
     "title": "Privacy Policy",
     "slug": "privacy-policy",
-    "description": "Your use of the Website is also governed by our Privacy Policy, which can be found [link to Privacy Policy]. By using the Website, you consent to the practices described in the Privacy Policy.",
+    "description": "Your use of the website is also governed by our Privacy Policy. By using the site you consent to the practices described there.",
     "type": "global",
     "issued_by": "Super Admin",
     "is_approved": 1,
     "language": "en",
-    "translated_languages": ["en"]
+    "translated_languages": [
+      "en"
+    ]
   },
   {
-    "id": 11,
-    "title": "Use of the Website",
-    "slug": "use-of-the-website",
-    "description": "You must be at least [Age] years old to use this Website. By using the Website, you represent and warrant that you are at least [Age] years old. You agree to use the Website for lawful purposes only and in a manner that does not infringe upon the rights of others.",
+    "id": 93,
+    "title": "Limitation of Liability",
+    "slug": "limitation-of-liability",
+    "description": "The website is provided \"as is\". ALORII is not liable for any indirect or consequential damages arising from its use.",
     "type": "global",
     "issued_by": "Super Admin",
     "is_approved": 1,
     "language": "en",
-    "translated_languages": ["en"]
-  },
-  {
-    "id": 12,
-    "title": "Acceptance of Terms",
-    "slug": "acceptance-of-terms",
-    "description": "By using this Website, you agree to comply with and be bound by these terms and conditions. If you do not agree to these terms, please do not use the Website.",
-    "type": "global",
-    "issued_by": "Super Admin",
-    "is_approved": 1,
-    "language": "en",
-    "translated_languages": ["en"]
-  },
-  {
-    "id": 1,
-    "title": "Disclaimers and Limitation of Liability",
-    "slug": "disclaimers-and-limitation-of-liability",
-    "description": "The Website is provided \"as is\" and \"as available\" without any warranties, either expressed or implied. ALORII shall not be liable for any direct, indirect, incidental, special, consequential, or punitive damages resulting from the use or inability to use the Website.",
-    "type": "global",
-    "issued_by": "Super Admin",
-    "is_approved": 1,
-    "language": "en",
-    "translated_languages": ["en"]
-  },
-  {
-    "id": 2,
-    "title": "Intellectual Property",
-    "slug": "intellectual-property",
-    "description": "The Website and its original content, features, and functionality are owned by [Your Company] and are protected by international copyright, trademark, and other intellectual property laws.",
-    "type": "global",
-    "issued_by": "Super Admin",
-    "is_approved": 1,
-    "language": "en",
-    "translated_languages": ["en"]
-  },
-  {
-    "id": 3,
-    "title": "Privacy Policy",
-    "slug": "privacy-policy",
-    "description": "Your use of the Website is also governed by our Privacy Policy, which can be found [link to Privacy Policy]. By using the Website, you consent to the practices described in the Privacy Policy.",
-    "type": "global",
-    "issued_by": "Super Admin",
-    "is_approved": 1,
-    "language": "en",
-    "translated_languages": ["en"]
-  },
-  {
-    "id": 4,
-    "title": "Use of the Website",
-    "slug": "use-of-the-website",
-    "description": "You must be at least [Age] years old to use this Website. By using the Website, you represent and warrant that you are at least [Age] years old. You agree to use the Website for lawful purposes only and in a manner that does not infringe upon the rights of others.",
-    "type": "global",
-    "issued_by": "Super Admin",
-    "is_approved": 1,
-    "language": "en",
-    "translated_languages": ["en"]
-  },
-  {
-    "id": 5,
-    "title": "Acceptance of Terms",
-    "slug": "acceptance-of-terms",
-    "description": "By using this Website, you agree to comply with and be bound by these terms and conditions. If you do not agree to these terms, please do not use the Website.",
-    "type": "global",
-    "issued_by": "Super Admin",
-    "is_approved": 1,
-    "language": "en",
-    "translated_languages": ["en"]
+    "translated_languages": [
+      "en"
+    ]
   }
 ]

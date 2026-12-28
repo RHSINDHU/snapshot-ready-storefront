@@ -1,161 +1,181 @@
 [
   {
-    "id": 62,
-    "name": "Shake",
+    "id": 101,
+    "name": "Limited Edition",
     "language": "en",
-    "translated_languages": ["en"],
-    "slug": "shake",
+    "translated_languages": [
+      "en"
+    ],
+    "slug": "limited-edition",
     "details": null,
     "image": [],
     "icon": null,
     "type": {
-      "id": 11,
-      "name": "Medicine",
-      "slug": "medicine",
+      "id": 12,
+      "name": "Jewellery",
+      "slug": "jewellery",
       "logo": null
     }
   },
   {
-    "id": 61,
-    "name": "Plant Based Protein",
+    "id": 102,
+    "name": "Bridal",
     "language": "en",
-    "translated_languages": ["en"],
-    "slug": "plant-based-protein",
+    "translated_languages": [
+      "en"
+    ],
+    "slug": "bridal",
     "details": null,
     "image": [],
     "icon": null,
     "type": {
-      "id": 11,
-      "name": "Medicine",
-      "slug": "medicine",
+      "id": 12,
+      "name": "Jewellery",
+      "slug": "jewellery",
       "logo": null
     }
   },
   {
-    "id": 60,
-    "name": "Health & Wellness",
+    "id": 103,
+    "name": "Statement",
     "language": "en",
-    "translated_languages": ["en"],
-    "slug": "health-&-wellness",
+    "translated_languages": [
+      "en"
+    ],
+    "slug": "statement",
     "details": null,
     "image": [],
     "icon": null,
     "type": {
-      "id": 11,
-      "name": "Medicine",
-      "slug": "medicine",
+      "id": 12,
+      "name": "Jewellery",
+      "slug": "jewellery",
       "logo": null
     }
   },
   {
-    "id": 59,
-    "name": "Injury Management",
+    "id": 104,
+    "name": "Stacking",
     "language": "en",
-    "translated_languages": ["en"],
-    "slug": "injury-management",
+    "translated_languages": [
+      "en"
+    ],
+    "slug": "stacking",
     "details": null,
     "image": [],
     "icon": null,
     "type": {
-      "id": 11,
-      "name": "Medicine",
-      "slug": "medicine",
+      "id": 12,
+      "name": "Jewellery",
+      "slug": "jewellery",
       "logo": null
     }
   },
   {
-    "id": 58,
-    "name": "Safety Essentials",
+    "id": 105,
+    "name": "Layer",
     "language": "en",
-    "translated_languages": ["en"],
-    "slug": "safety-essentials",
+    "translated_languages": [
+      "en"
+    ],
+    "slug": "layer",
     "details": null,
     "image": [],
     "icon": null,
     "type": {
-      "id": 11,
-      "name": "Medicine",
-      "slug": "medicine",
+      "id": 12,
+      "name": "Jewellery",
+      "slug": "jewellery",
       "logo": null
     }
   },
   {
-    "id": 57,
-    "name": "Safe",
+    "id": 106,
+    "name": "New In",
     "language": "en",
-    "translated_languages": ["en"],
-    "slug": "safe",
+    "translated_languages": [
+      "en"
+    ],
+    "slug": "new-in",
     "details": null,
     "image": [],
     "icon": null,
     "type": {
-      "id": 11,
-      "name": "Medicine",
-      "slug": "medicine",
+      "id": 12,
+      "name": "Jewellery",
+      "slug": "jewellery",
       "logo": null
     }
   },
   {
-    "id": 56,
-    "name": "Safety Certified",
+    "id": 107,
+    "name": "Pearl",
     "language": "en",
-    "translated_languages": ["en"],
-    "slug": "safety-certified",
+    "translated_languages": [
+      "en"
+    ],
+    "slug": "pearl",
     "details": null,
     "image": [],
     "icon": null,
     "type": {
-      "id": 11,
-      "name": "Medicine",
-      "slug": "medicine",
+      "id": 12,
+      "name": "Jewellery",
+      "slug": "jewellery",
       "logo": null
     }
   },
   {
-    "id": 55,
-    "name": "Baby Growth",
+    "id": 108,
+    "name": "Gold Tone",
     "language": "en",
-    "translated_languages": ["en"],
-    "slug": "baby-growth",
+    "translated_languages": [
+      "en"
+    ],
+    "slug": "gold-tone",
     "details": null,
     "image": [],
     "icon": null,
     "type": {
-      "id": 11,
-      "name": "Medicine",
-      "slug": "medicine",
+      "id": 12,
+      "name": "Jewellery",
+      "slug": "jewellery",
       "logo": null
     }
   },
   {
-    "id": 54,
-    "name": "Baby Milk",
+    "id": 109,
+    "name": "Gift",
     "language": "en",
-    "translated_languages": ["en"],
-    "slug": "baby-milk",
+    "translated_languages": [
+      "en"
+    ],
+    "slug": "gift",
     "details": null,
     "image": [],
     "icon": null,
     "type": {
-      "id": 11,
-      "name": "Medicine",
-      "slug": "medicine",
+      "id": 12,
+      "name": "Jewellery",
+      "slug": "jewellery",
       "logo": null
     }
   },
   {
-    "id": 53,
-    "name": "Infant Formula",
+    "id": 110,
+    "name": "Everyday",
     "language": "en",
-    "translated_languages": ["en"],
-    "slug": "infant-formula",
+    "translated_languages": [
+      "en"
+    ],
+    "slug": "everyday",
     "details": null,
     "image": [],
     "icon": null,
     "type": {
-      "id": 11,
-      "name": "Medicine",
-      "slug": "medicine",
+      "id": 12,
+      "name": "Jewellery",
+      "slug": "jewellery",
       "logo": null
     }
   }

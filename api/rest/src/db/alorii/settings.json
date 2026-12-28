@@ -62,26 +62,26 @@
     "siteTitle": "ALORII",
     "freeShipping": false,
     "signupPoints": 100,
-    "siteSubtitle": "Your next ecommerce",
+    "siteSubtitle": "Considered jewellery, designed to be worn every day",
     "shippingClass": "1",
     "contactDetails": {
-      "contact": "+129290122122",
+      "contact": "+44 20 7000 0000",
       "socials": [
         {
-          "url": "https://www.facebook.com/redqinc",
+          "url": "https://www.instagram.com/",
+          "icon": "InstagramIcon"
+        },
+        {
+          "url": "https://www.facebook.com/",
           "icon": "FacebookIcon"
         },
         {
-          "url": "https://twitter.com/RedqTeam",
-          "icon": "TwitterIcon"
-        },
-        {
-          "url": "https://www.instagram.com/redqteam",
-          "icon": "InstagramIcon"
+          "url": "https://www.pinterest.com/",
+          "icon": "PinterestIcon"
         }
       ],
-      "website": "https://redq.io",
-      "emailAddress": "demo@demo.com",
+      "website": "https://alorii.co",
+      "emailAddress": "hello@alorii.co",
       "location": {
         "lat": 42.9585979,
         "lng": -76.9087202,
@@ -121,10 +121,10 @@
     "useAi": false,
     "defaultAi": "openai",
     "maxShopDistance": null,
-    "siteLink": "https://alorii.redq.io",
-    "copyrightText": "Copyright \u00a9 REDQ. All rights reserved worldwide.",
-    "externalText": "REDQ",
-    "externalLink": "https://redq.io",
+    "siteLink": "https://alorii.co",
+    "copyrightText": "Copyright © ALORII. All rights reserved worldwide.",
+    "externalText": "ALORII",
+    "externalLink": "https://alorii.co",
     "smsEvent": {
       "admin": {
         "statusChangeOrder": false,

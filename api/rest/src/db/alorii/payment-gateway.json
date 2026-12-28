@@ -1,1 +1,14 @@
-[]
+[
+  {
+    "name": "stripe",
+    "title": "Stripe"
+  },
+  {
+    "name": "paypal",
+    "title": "PayPal"
+  },
+  {
+    "name": "cod",
+    "title": "Cash on Delivery"
+  }
+]

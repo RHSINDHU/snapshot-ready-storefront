@@ -1,134 +1,96 @@
 [
   {
-    "id": 2,
-    "shop_id": 3,
-    "amount": 10,
-    "payment_method": "cash",
-    "status": "pending",
-    "details": "iojiojio",
-    "note": "joijo",
+    "id": 1,
+    "shop_id": 1,
+    "amount": 1200,
+    "payment_method": "bank",
+    "status": "approved",
+    "details": "ALORII Jewellery — Studio Bank 00012345678",
+    "note": "Monthly payout",
     "deleted_at": null,
-    "created_at": "2023-11-07T23:13:08.000000Z",
-    "updated_at": "2023-11-07T23:13:08.000000Z",
+    "created_at": "2026-02-01T09:13:08.000000Z",
+    "updated_at": "2026-02-03T11:02:00.000000Z",
     "shop": {
-      "id": 3,
+      "id": 1,
       "owner_id": 1,
-      "name": "Bags Shop",
-      "slug": "bags-shop",
-      "description": "The Bag shop is the best shop around the city. This is being run under the store owner and our aim is to provide quality product and hassle free customer service.",
+      "name": "ALORII Jewellery",
+      "slug": "alorii-jewellery",
+      "description": "ALORII is a modern jewellery house creating considered, gold-tone pieces — earrings, necklaces, rings and bracelets designed to be worn every day and kept for seasons to come.",
       "cover_image": {
-        "id": "889",
-        "original": "https://alorii-files.s3.us-east-2.amazonaws.com/887/Untitled-1-%281%29.jpg",
-        "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/887/conversions/Untitled-1-%281%29-thumbnail.jpg"
+        "thumbnail": "/images/jewellery-detail.jpg",
+        "original": "/images/jewellery-detail.jpg",
+        "id": 1,
+        "file_name": "jewellery-detail.jpg"
       },
       "logo": {
-        "id": "888",
-        "original": "https://alorii-files.s3.us-east-2.amazonaws.com/886/Backpack.png",
-        "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/886/conversions/Backpack-thumbnail.jpg"
+        "thumbnail": "/images/jewellery-detail.jpg",
+        "original": "/images/jewellery-detail.jpg",
+        "id": 2,
+        "file_name": "jewellery-detail.jpg"
       },
       "is_active": 1,
       "address": {
-        "country": "USA",
-        "city": "Michigan",
-        "state": "Alabama",
-        "zip": "35203",
-        "street_address": "1740  Bedford Street"
+        "country": "United Kingdom",
+        "city": "London",
+        "state": "Greater London",
+        "zip": "W1K 3QB",
+        "street_address": "ALORII Studio, 1 Mount Street"
       },
       "settings": {
-        "notifications": {
-          "email": null
-        },
-        "contact": "212901921221",
-        "website": "https://redq.io",
-        "socials": [
-          {
-            "icon": "FacebookIcon",
-            "url": "https://www.facebook.com/"
-          },
-          {
-            "icon": "InstagramIcon",
-            "url": "https://www.instagram.com/"
-          }
-        ],
-        "location": {
-          "lat": -37.1374024,
-          "lng": 174.9685924,
-          "zip": "2579",
-          "city": "Ramarama",
-          "state": "Auckland",
-          "country": "New Zealand",
-          "formattedAddress": "Waharau Lane, Ramarama 2579, New Zealand"
-        }
+        "contact": "+44 20 7000 0000",
+        "socials": [],
+        "website": "alorii.co",
+        "location": []
       },
-      "notifications": null,
-      "created_at": "2021-06-27T03:47:23.000000Z",
-      "updated_at": "2023-10-19T06:52:14.000000Z"
+      "created_at": "2026-01-01T00:00:00.000000Z",
+      "updated_at": "2026-01-01T00:00:00.000000Z"
     }
   },
   {
-    "id": 1,
-    "shop_id": 3,
-    "amount": 300,
-    "payment_method": "Bkash",
-    "status": "approved",
-    "details": "01679373064\nBkash Personal",
-    "note": "Kinldy Send My Balance before next week.",
+    "id": 2,
+    "shop_id": 1,
+    "amount": 850,
+    "payment_method": "bank",
+    "status": "pending",
+    "details": "ALORII Jewellery — Studio Bank 00012345678",
+    "note": "Requested payout",
     "deleted_at": null,
-    "created_at": "2023-11-06T17:49:43.000000Z",
-    "updated_at": "2023-11-06T17:51:11.000000Z",
+    "created_at": "2026-03-05T14:20:00.000000Z",
+    "updated_at": "2026-03-05T14:20:00.000000Z",
     "shop": {
-      "id": 3,
+      "id": 1,
       "owner_id": 1,
-      "name": "Bags Shop",
-      "slug": "bags-shop",
-      "description": "The Bag shop is the best shop around the city. This is being run under the store owner and our aim is to provide quality product and hassle free customer service.",
+      "name": "ALORII Jewellery",
+      "slug": "alorii-jewellery",
+      "description": "ALORII is a modern jewellery house creating considered, gold-tone pieces — earrings, necklaces, rings and bracelets designed to be worn every day and kept for seasons to come.",
       "cover_image": {
-        "id": "889",
-        "original": "https://alorii-files.s3.us-east-2.amazonaws.com/887/Untitled-1-%281%29.jpg",
-        "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/887/conversions/Untitled-1-%281%29-thumbnail.jpg"
+        "thumbnail": "/images/jewellery-detail.jpg",
+        "original": "/images/jewellery-detail.jpg",
+        "id": 1,
+        "file_name": "jewellery-detail.jpg"
       },
       "logo": {
-        "id": "888",
-        "original": "https://alorii-files.s3.us-east-2.amazonaws.com/886/Backpack.png",
-        "thumbnail": "https://alorii-files.s3.us-east-2.amazonaws.com/886/conversions/Backpack-thumbnail.jpg"
+        "thumbnail": "/images/jewellery-detail.jpg",
+        "original": "/images/jewellery-detail.jpg",
+        "id": 2,
+        "file_name": "jewellery-detail.jpg"
       },
       "is_active": 1,
       "address": {
-        "country": "USA",
-        "city": "Michigan",
-        "state": "Alabama",
-        "zip": "35203",
-        "street_address": "1740  Bedford Street"
+        "country": "United Kingdom",
+        "city": "London",
+        "state": "Greater London",
+        "zip": "W1K 3QB",
+        "street_address": "ALORII Studio, 1 Mount Street"
       },
       "settings": {
-        "notifications": {
-          "email": null
-        },
-        "contact": "212901921221",
-        "website": "https://redq.io",
-        "socials": [
-          {
-            "icon": "FacebookIcon",
-            "url": "https://www.facebook.com/"
-          },
-          {
-            "icon": "InstagramIcon",
-            "url": "https://www.instagram.com/"
-          }
-        ],
-        "location": {
-          "lat": -37.1374024,
-          "lng": 174.9685924,
-          "zip": "2579",
-          "city": "Ramarama",
-          "state": "Auckland",
-          "country": "New Zealand",
-          "formattedAddress": "Waharau Lane, Ramarama 2579, New Zealand"
-        }
+        "contact": "+44 20 7000 0000",
+        "socials": [],
+        "website": "alorii.co",
+        "location": []
       },
-      "notifications": null,
-      "created_at": "2021-06-27T03:47:23.000000Z",
-      "updated_at": "2023-10-19T06:52:14.000000Z"
+      "created_at": "2026-01-01T00:00:00.000000Z",
+      "updated_at": "2026-01-01T00:00:00.000000Z"
     }
   }
 ]

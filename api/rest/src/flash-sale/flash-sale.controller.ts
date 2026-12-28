@@ -59,3 +59,63 @@ export class ProductsByFlashSaleController {
     return this.flashSaleService.findAllProductsByFlashSale(query);
   }
 }
+
+@Controller('vendor-requests-for-flash-sale')
+export class VendorRequestsForFlashSaleController {
+  constructor(private flashSaleService: FlashSaleService) {}
+
+  @Post()
+  create(@Body() body: any) {
+    return this.flashSaleService.createFlashSaleRequest(body);
+  }
+
+  @Get()
+  findAll(@Query() query: GetFlashSaleDto) {
+    return this.flashSaleService.findAllFlashSaleRequests(query);
+  }
+
+  @Get(':id')
+  findOne(@Param('id') id: string) {
+    return this.flashSaleService.getFlashSaleRequest(id);
+  }
+
+  @Put(':id')
+  update(@Param('id') id: string, @Body() body: any) {
+    return this.flashSaleService.updateFlashSaleRequest(+id, body);
+  }
+
+  @Delete(':id')
+  remove(@Param('id') id: string) {
+    return this.flashSaleService.removeFlashSaleRequest(+id);
+  }
+}
+
+@Controller('requested-products-for-flash-sale')
+export class RequestedProductsForFlashSaleController {
+  constructor(private flashSaleService: FlashSaleService) {}
+
+  @Get()
+  findAll(@Query() query: any) {
+    return this.flashSaleService.findAllRequestedProductsForFlashSale(query);
+  }
+}
+
+@Controller('approve-flash-sale-requested-products')
+export class ApproveFlashSaleRequestedProductsController {
+  constructor(private flashSaleService: FlashSaleService) {}
+
+  @Post()
+  approve(@Body() body: { id: number | string }) {
+    return this.flashSaleService.approveFlashSaleRequestedProducts(body);
+  }
+}
+
+@Controller('disapprove-flash-sale-requested-products')
+export class DisapproveFlashSaleRequestedProductsController {
+  constructor(private flashSaleService: FlashSaleService) {}
+
+  @Post()
+  disapprove(@Body() body: { id: number | string }) {
+    return this.flashSaleService.disapproveFlashSaleRequestedProducts(body);
+  }
+}
