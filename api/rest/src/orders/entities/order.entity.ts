@@ -43,6 +43,7 @@ export enum PaymentStatusType {
 export class Order extends CoreEntity {
   tracking_number: string;
   customer_id: number;
+  customer_name?: string;
   customer_contact: string;
   customer: User;
   parent_order?: Order;

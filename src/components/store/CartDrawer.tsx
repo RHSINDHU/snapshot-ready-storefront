@@ -1,14 +1,12 @@
-import { useState } from "react";
-import { Link } from "@tanstack/react-router";
+import { Link, useNavigate } from "@tanstack/react-router";
 import { LockKeyhole, Minus, Plus, ShoppingBag, Trash2 } from "lucide-react";
 import { Sheet, SheetClose, SheetContent, SheetDescription, SheetHeader, SheetTitle } from "@/components/ui/sheet";
-import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle } from "@/components/ui/dialog";
 import { formatPrice } from "@/data/products";
 import { FREE_SHIPPING_THRESHOLD, useCart } from "@/lib/cart";
 
 export function CartDrawer() {
   const { items, count, subtotal, shipping, total, isOpen, setIsOpen, removeItem, updateQuantity } = useCart();
-  const [checkoutOpen, setCheckoutOpen] = useState(false);
+  const navigate = useNavigate();
   const remaining = Math.max(0, FREE_SHIPPING_THRESHOLD - subtotal);
 
   return (
@@ -58,24 +56,14 @@ export function CartDrawer() {
                 ))}
               </div>
               <div className="border-t bg-card px-6 py-5">
-                <div className="space-y-2 text-xs"><div className="flex justify-between"><span className="text-muted-foreground">Subtotal</span><span>{formatPrice(subtotal)}</span></div><div className="flex justify-between"><span className="text-muted-foreground">Delivery</span><span>{shipping === 0 ? "Complimentary" : formatPrice(shipping)}</span></div><div className="flex justify-between border-t pt-3 text-sm font-semibold"><span>Total</span><span>{formatPrice(total)}</span></div></div>
-                <button onClick={() => setCheckoutOpen(true)} className="luxury-button mt-5 w-full"><LockKeyhole className="size-3.5" /> Proceed to checkout</button>
-                <p className="mt-3 text-center text-[0.6rem] text-muted-foreground">Taxes included. Delivery calculated for this preview.</p>
+                <div className="space-y-2 text-xs"><div className="flex justify-between"><span className="text-muted-foreground">Subtotal</span><span>{formatPrice(subtotal)}</span></div><div className="flex justify-between"><span className="text-muted-foreground">Delivery</span><span>{shipping === 0 ? "Complimentary" : `From ${formatPrice(shipping)}`}</span></div><div className="flex justify-between border-t pt-3 text-sm font-semibold"><span>Total</span><span>{formatPrice(total)}</span></div></div>
+                <button onClick={() => { setIsOpen(false); navigate({ to: "/checkout" }); }} className="luxury-button mt-5 w-full"><LockKeyhole className="size-3.5" /> Proceed to checkout</button>
+                <p className="mt-3 text-center text-[0.6rem] text-muted-foreground">Taxes included. Live delivery options are confirmed at checkout.</p>
               </div>
             </>
           )}
         </SheetContent>
       </Sheet>
-      <Dialog open={checkoutOpen} onOpenChange={setCheckoutOpen}>
-        <DialogContent className="max-w-md rounded-none bg-background p-8 sm:p-10">
-          <DialogHeader>
-            <p className="eyebrow text-gold">Design preview</p>
-            <DialogTitle className="font-display text-4xl font-medium tracking-tight">Checkout isn’t connected yet</DialogTitle>
-            <DialogDescription className="pt-3 leading-6">Your shopping bag works and is saved on this device. Secure checkout can be connected when you’re ready to launch; this preview never asks for or stores card details.</DialogDescription>
-          </DialogHeader>
-          <button onClick={() => { setCheckoutOpen(false); setIsOpen(false); }} className="luxury-button mt-4 w-full">Continue shopping</button>
-        </DialogContent>
-      </Dialog>
     </>
   );
 }

@@ -5,6 +5,8 @@ export class CreateOrderDto {
   shop_id?: number;
   coupon_id?: number;
   status: string;
+  customer_id?: number;
+  customer_name?: string;
   customer_contact: string;
   products: ConnectProductOrderPivot[];
   amount: number;
@@ -16,6 +18,7 @@ export class CreateOrderDto {
   discount?: number;
   delivery_fee?: number;
   delivery_time: string;
+  logistics_provider?: string;
   card?: CardInput;
   billing_address?: UserAddressInput;
   shipping_address?: UserAddressInput;

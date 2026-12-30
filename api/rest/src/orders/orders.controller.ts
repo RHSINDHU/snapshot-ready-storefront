@@ -12,6 +12,11 @@ import {
 } from '@nestjs/common';
 import { CreateOrderStatusDto } from './dto/create-order-status.dto';
 import { CreateOrderDto } from './dto/create-order.dto';
+import {
+  CheckoutSessionResponse,
+  CreateCheckoutSessionDto,
+  VerifyCheckoutPaymentDto,
+} from './dto/create-checkout-session.dto';
 import { GetOrderFilesDto, OrderFilesPaginator } from './dto/get-downloads.dto';
 import { GetOrderStatusesDto } from './dto/get-order-statuses.dto';
 import { GetOrdersDto, OrderPaginator } from './dto/get-orders.dto';
@@ -58,6 +63,20 @@ export class OrdersController {
   @Post('checkout/verify')
   verifyCheckout(@Query() query: CheckoutVerificationDto) {
     return this.ordersService.verifyCheckout(query);
+  }
+
+  @Post('checkout-session')
+  async createCheckoutSession(
+    @Body() createCheckoutSessionDto: CreateCheckoutSessionDto,
+  ): Promise<CheckoutSessionResponse> {
+    return this.ordersService.createCheckoutSession(createCheckoutSessionDto);
+  }
+
+  @Post('verify-payment')
+  async verifyPayment(@Body() verifyCheckoutPaymentDto: VerifyCheckoutPaymentDto) {
+    return this.ordersService.verifyCheckoutPayment(
+      verifyCheckoutPaymentDto.session_id,
+    );
   }
   @Post('/payment')
   @HttpCode(200)

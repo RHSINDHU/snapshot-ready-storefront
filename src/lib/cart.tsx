@@ -18,10 +18,12 @@ type CartAction =
   | { type: "hydrate"; items: CartItem[] }
   | { type: "add"; item: CartItem }
   | { type: "remove"; key: string }
+  | { type: "clear" }
   | { type: "quantity"; key: string; quantity: number };
 
 export function cartReducer(state: CartState, action: CartAction): CartState {
   if (action.type === "hydrate") return { items: action.items };
+  if (action.type === "clear") return { items: [] };
   if (action.type === "remove") return { items: state.items.filter((item) => item.key !== action.key) };
   if (action.type === "quantity") {
     return {
@@ -56,6 +58,7 @@ type CartContextValue = {
   addItem: (product: Product, quantity?: number, color?: string, size?: string) => void;
   removeItem: (key: string) => void;
   updateQuantity: (key: string, quantity: number) => void;
+  clear: () => void;
 };
 
 const CartContext = createContext<CartContextValue | null>(null);
@@ -98,6 +101,7 @@ export function CartProvider({ children }: { children: ReactNode }) {
       },
       removeItem: (key) => dispatch({ type: "remove", key }),
       updateQuantity: (key, quantity) => dispatch({ type: "quantity", key, quantity }),
+      clear: () => dispatch({ type: "clear" }),
     };
   }, [isOpen, state.items]);
 

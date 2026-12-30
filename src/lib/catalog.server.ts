@@ -28,11 +28,11 @@ type ApiProduct = {
   status?: string | null;
 };
 
-function apiBase(): string {
+export function apiBase(): string {
   return (process.env['STORE_API_URL'] ?? 'http://localhost:9000/api').replace(/\/+$/, '');
 }
 
-function shopSlug(): string {
+export function shopSlug(): string {
   return process.env['STORE_SHOP_SLUG'] ?? 'alorii-jewellery';
 }
 
@@ -83,8 +83,8 @@ export async function listStoreCatalog(): Promise<{ products: Product[]; categor
       const gallery = (Array.isArray(row.gallery) ? row.gallery : []).map(imageUrl).filter(Boolean);
       const image = imageUrl(row.image) || gallery[0] || '';
       const colors = (Array.isArray(row.colors) ? row.colors : [])
-        .filter((colour): colour is { name: string; hex?: string } => Boolean(colour?.name))
-        .map((colour) => ({ name: colour.name, hex: colour.hex ?? '#C6A76A' }));
+        .filter((colour: any) => Boolean(colour?.name))
+        .map((colour: any) => ({ name: colour.name, hex: colour.hex ?? '#C6A76A' }));
       const sizes = toStringList(row.sizes);
       products.push({
         id: row.id,

@@ -206,4 +206,23 @@ export class StripePaymentService {
       },
     };
   }
+
+  /**
+   * Creates a Stripe hosted Checkout session. Throws on failure so the caller
+   * can surface the Stripe error rather than silently returning nothing.
+   */
+  async createCheckoutSession(
+    params: Stripe.Checkout.SessionCreateParams,
+  ): Promise<Stripe.Checkout.Session> {
+    return this.stripeClient.checkout.sessions.create(params);
+  }
+
+  /**
+   * Retrieves a Checkout session so the caller can confirm it was paid.
+   */
+  async retrieveCheckoutSession(
+    session_id: string,
+  ): Promise<Stripe.Checkout.Session> {
+    return this.stripeClient.checkout.sessions.retrieve(session_id);
+  }
 }
